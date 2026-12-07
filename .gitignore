@@ -1,0 +1,13 @@
+# 大きなバイナリ（MediaPipe 等）は git に入れない。内容は Config/Vendor.sha256 で照合する（入手方法は README.md）。
+/Vendor/
+# ビルド生成物・キャッシュ
+/.build/
+/.cache/
+DerivedData/
+build/
+# Xcode の個人設定
+xcuserdata/
+*.xcuserstate
+.DS_Store
+# ローカル作業用のメモ（公開しない）
+/CODEX_INVENTORY.md

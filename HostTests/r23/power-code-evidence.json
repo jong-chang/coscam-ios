@@ -1,0 +1,1221 @@
+{
+ "createdBy": "build_report.py (host-only, read-only analysis of PKLG traces)",
+ "tracesParsed": 118,
+ "handles": {
+  "FEC7_write_valueHandle": 18,
+  "FEC8_notify_valueHandle": 14,
+  "basis": "Read By Type (0x2803) discovery responses in 74 traces; identical in every trace with discovery"
+ },
+ "FEC7DistinctPayloads": {
+  "a0040193": {
+   "count": 80,
+   "byKind": {
+    "coscam-or-dev-build(PairedClockCapture)": 46,
+    "coscam": 31,
+    "official-godox-app": 3
+   },
+   "traces": [
+    "admission-bayer-firing-01.pklg",
+    "admission-bayer-firing-repeat2.pklg",
+    "admission-bayer-firing-repeat3.pklg",
+    "admission-bayer-reference90-01.pklg",
+    "capacity-bayer-projected-01.pklg",
+    "capacity-bayer-reference-01.pklg",
+    "central-bayer-center-01.pklg",
+    "central-bayer-early-01.pklg",
+    "central-bayer-post-reference90-01.pklg",
+    "central-bayer-reference90-01.pklg",
+    "coscam-v10-explicit-ui-shot1-01.pklg",
+    "coscam-v10-explicit-ui-shot2-01.pklg",
+    "coscam-v11-bayer-flash-01.pklg",
+    "coscam-v11-bayer-reference-01.pklg",
+    "coscam-v11-proraw-flash-01.pklg",
+    "coscam-v11-proraw-reference-01.pklg",
+    "coscam-v12-bayer-flash150-01.pklg",
+    "coscam-v12-bayer-flash90-01.pklg",
+    "coscam-v4-optical-once-01.pklg",
+    "coscam-v4-prepare-only-01.pklg",
+    "coscam-v5-reference4-01.pklg",
+    "coscam-v5-take4-01.pklg",
+    "coscam-v5-take4-repeat2.pklg",
+    "coscam-v6-reference60-01.pklg",
+    "coscam-v6-take60-01.pklg",
+    "coscam-v7-preapi0-reference60-01.pklg",
+    "coscam-v7-preapi0-take60-01.pklg",
+    "coscam-v7-preapi120-reference60-01.pklg",
+    "coscam-v7-preapi120-take60-01.pklg",
+    "coscam-v7-preapi120-take60-repeat2.pklg",
+    "coscam-v7-preapi30-take60-01.pklg",
+    "coscam-v7-preapi60-take60-01.pklg",
+    "coscam-v7-preapi90-take60-01.pklg",
+    "coscam-v8-preview-preapi120-reference15-01.pklg",
+    "coscam-v8-preview-preapi120-reference30-01.pklg",
+    "coscam-v8-preview-preapi120-reference60-01.pklg",
+    "coscam-v8-preview-preapi120-take15-01.pklg",
+    "coscam-v8-preview-preapi120-take15-repeat2-01.pklg",
+    "coscam-v8-preview-preapi120-take30-01.pklg",
+    "coscam-v8-preview-preapi120-take30-repeat2-01.pklg",
+    "coscam-v8-preview-preapi120-take60-01.pklg",
+    "delay-bayer-api60-01.pklg",
+    "delay-bayer-api90-01.pklg",
+    "delay-bayer-api90-r2.pklg",
+    "delay-bayer-api90-r3.pklg",
+    "delay-bayer-reference-01.pklg",
+    "frame-bayer-boundary-01.pklg",
+    "frame-bayer-reference90-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-manual-ttl-mode-roundtrip-01.pklg",
+    "nearest-bayer-firing-01.pklg",
+    "nearest-bayer-firing-repeat2.pklg",
+    "nearest-bayer-firing-repeat3.pklg",
+    "nearest-bayer-reference90-01.pklg",
+    "ordinary10-static01.pklg",
+    "ordinary10-static02.pklg",
+    "ordinary4-static01.pklg",
+    "ordinary4-static02.pklg",
+    "ordinary5-static01.pklg",
+    "ordinary6-static01.pklg",
+    "ordinary7-static01.pklg",
+    "ordinary8-static01.pklg",
+    "ordinary8-static02.pklg",
+    "phase-bayer-early-01.pklg",
+    "phase-bayer-late-01.pklg",
+    "phase-bayer-reference90-01.pklg",
+    "preview-bayer-projected90-01.pklg",
+    "preview-bayer-projected90-r2.pklg",
+    "preview-bayer-projected90-r3.pklg",
+    "preview-bayer-reference90-01.pklg",
+    "projection-bayer-new-01.pklg",
+    "projection-bayer-reference-01.pklg",
+    "projection-bayer-repeat-01.pklg",
+    "projection-bayer-self-01.pklg",
+    "ready-bayer-projected-01.pklg",
+    "ready-bayer-reference-01.pklg",
+    "tolerance-bayer-early-01.pklg",
+    "tolerance-bayer-late-01.pklg",
+    "tolerance-bayer-reference90-01.pklg"
+   ]
+  },
+  "a00146a9": {
+   "count": 77,
+   "byKind": {
+    "coscam-or-dev-build(PairedClockCapture)": 46,
+    "coscam": 30,
+    "official-godox-app": 1
+   },
+   "traces": [
+    "admission-bayer-firing-01.pklg",
+    "admission-bayer-firing-repeat2.pklg",
+    "admission-bayer-firing-repeat3.pklg",
+    "admission-bayer-reference90-01.pklg",
+    "capacity-bayer-projected-01.pklg",
+    "capacity-bayer-reference-01.pklg",
+    "central-bayer-center-01.pklg",
+    "central-bayer-early-01.pklg",
+    "central-bayer-post-reference90-01.pklg",
+    "central-bayer-reference90-01.pklg",
+    "coscam-v10-explicit-ui-shot1-01.pklg",
+    "coscam-v10-explicit-ui-shot2-01.pklg",
+    "coscam-v11-bayer-flash-01.pklg",
+    "coscam-v11-bayer-reference-01.pklg",
+    "coscam-v11-proraw-flash-01.pklg",
+    "coscam-v11-proraw-reference-01.pklg",
+    "coscam-v12-bayer-flash150-01.pklg",
+    "coscam-v12-bayer-flash90-01.pklg",
+    "coscam-v4-optical-once-01.pklg",
+    "coscam-v4-prepare-only-01.pklg",
+    "coscam-v5-reference4-01.pklg",
+    "coscam-v5-take4-repeat2.pklg",
+    "coscam-v6-reference60-01.pklg",
+    "coscam-v6-take60-01.pklg",
+    "coscam-v7-preapi0-reference60-01.pklg",
+    "coscam-v7-preapi0-take60-01.pklg",
+    "coscam-v7-preapi120-reference60-01.pklg",
+    "coscam-v7-preapi120-take60-01.pklg",
+    "coscam-v7-preapi120-take60-repeat2.pklg",
+    "coscam-v7-preapi30-take60-01.pklg",
+    "coscam-v7-preapi60-take60-01.pklg",
+    "coscam-v7-preapi90-take60-01.pklg",
+    "coscam-v8-preview-preapi120-reference15-01.pklg",
+    "coscam-v8-preview-preapi120-reference30-01.pklg",
+    "coscam-v8-preview-preapi120-reference60-01.pklg",
+    "coscam-v8-preview-preapi120-take15-01.pklg",
+    "coscam-v8-preview-preapi120-take15-repeat2-01.pklg",
+    "coscam-v8-preview-preapi120-take30-01.pklg",
+    "coscam-v8-preview-preapi120-take30-repeat2-01.pklg",
+    "coscam-v8-preview-preapi120-take60-01.pklg",
+    "delay-bayer-api60-01.pklg",
+    "delay-bayer-api90-01.pklg",
+    "delay-bayer-api90-r2.pklg",
+    "delay-bayer-api90-r3.pklg",
+    "delay-bayer-reference-01.pklg",
+    "frame-bayer-boundary-01.pklg",
+    "frame-bayer-reference90-01.pklg",
+    "godox-power-step-and-restore-02.pklg",
+    "nearest-bayer-firing-01.pklg",
+    "nearest-bayer-firing-repeat2.pklg",
+    "nearest-bayer-firing-repeat3.pklg",
+    "nearest-bayer-reference90-01.pklg",
+    "ordinary10-static01.pklg",
+    "ordinary10-static02.pklg",
+    "ordinary4-static01.pklg",
+    "ordinary4-static02.pklg",
+    "ordinary5-static01.pklg",
+    "ordinary6-static01.pklg",
+    "ordinary7-static01.pklg",
+    "ordinary8-static01.pklg",
+    "ordinary8-static02.pklg",
+    "phase-bayer-early-01.pklg",
+    "phase-bayer-late-01.pklg",
+    "phase-bayer-reference90-01.pklg",
+    "preview-bayer-projected90-01.pklg",
+    "preview-bayer-projected90-r2.pklg",
+    "preview-bayer-projected90-r3.pklg",
+    "preview-bayer-reference90-01.pklg",
+    "projection-bayer-new-01.pklg",
+    "projection-bayer-reference-01.pklg",
+    "projection-bayer-repeat-01.pklg",
+    "projection-bayer-self-01.pklg",
+    "ready-bayer-projected-01.pklg",
+    "ready-bayer-reference-01.pklg",
+    "tolerance-bayer-early-01.pklg",
+    "tolerance-bayer-late-01.pklg",
+    "tolerance-bayer-reference90-01.pklg"
+   ]
+  },
+  "b00dff": {
+   "count": 9,
+   "byKind": {
+    "official-godox-app": 9
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "e10600030000010288": {
+   "count": 9,
+   "byKind": {
+    "official-godox-app": 9
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "e106001900000118aa": {
+   "count": 9,
+   "byKind": {
+    "official-godox-app": 9
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "e12600060000218d49fa0fbd36418de6af87d44923f94657afe4da017db16fbc07f07966f6e973c249": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "official-baseline-continuous-01.pklg"
+   ]
+  },
+  "b00e1d": {
+   "count": 9,
+   "byKind": {
+    "official-godox-app": 9
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "a00300a3": {
+   "count": 11,
+   "byKind": {
+    "official-godox-app": 11
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "e126000600002125b5605f13a28efcf72d434f164a8fbde1ab2ac1a62fc5ca5441074fc3b43e71b143": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "official-baseline-continuous-01.pklg"
+   ]
+  },
+  "e12600060000211fe11aa5596a1aaaa10ce61a25248e13ffe780264dbb2458e6e2f9bad2a7acb6344a": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "official-lens-continuous-03.pklg"
+   ]
+  },
+  "e12600060000212bb2af636546d3d3b4db4cfb3095d1757cb5b9ab09575a385695b3dd04581c28aa6e": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "e12600060000211c37db09491f8fc47ca0ddb70d6101bdc4952db7db71f23eb975621555d6d26b8961": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg"
+   ]
+  },
+  "e1260006000021b673811dd0ba1a3926e8df01ff47656e39fa578d2bceea3b687695aa32fc117433ce": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "godox-exposure-ui-controls-01.pklg"
+   ]
+  },
+  "a00301fd": {
+   "count": 2,
+   "byKind": {
+    "official-godox-app": 2
+   },
+   "traces": [
+    "godox-exposure-ui-controls-01.pklg"
+   ]
+  },
+  "a00400cd": {
+   "count": 2,
+   "byKind": {
+    "official-godox-app": 2
+   },
+   "traces": [
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-manual-ttl-mode-roundtrip-01.pklg"
+   ]
+  },
+  "e12600060000212a9ecb70aca577b735b93f18bfe97169070bbb765a100ddeebd39b5796d9ad296398": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "godox-power-readback-reference-01.pklg"
+   ]
+  },
+  "a00135b3": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "godox-power-step-and-restore-02.pklg"
+   ]
+  },
+  "e1260006000021de432689a9482e6527d29d97b7ede41c0939263c342e570e162de5211bcecf69078f": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "godox-shutter-setting-roundtrip-01.pklg"
+   ]
+  },
+  "e1260006000021d52451c43e6ac655de6cf86e0991b53096cbb7d192624aac864c3b98035e5d1ae352": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "godox-wall-positive60-iso100.pklg"
+   ]
+  }
+ },
+ "FEC8DistinctPayloads": {
+  "a4": {
+   "count": 82,
+   "byKind": {
+    "coscam-or-dev-build(PairedClockCapture)": 46,
+    "coscam": 31,
+    "official-godox-app": 5
+   },
+   "traces": [
+    "admission-bayer-firing-01.pklg",
+    "admission-bayer-firing-repeat2.pklg",
+    "admission-bayer-firing-repeat3.pklg",
+    "admission-bayer-reference90-01.pklg",
+    "capacity-bayer-projected-01.pklg",
+    "capacity-bayer-reference-01.pklg",
+    "central-bayer-center-01.pklg",
+    "central-bayer-early-01.pklg",
+    "central-bayer-post-reference90-01.pklg",
+    "central-bayer-reference90-01.pklg",
+    "coscam-v10-explicit-ui-shot1-01.pklg",
+    "coscam-v10-explicit-ui-shot2-01.pklg",
+    "coscam-v11-bayer-flash-01.pklg",
+    "coscam-v11-bayer-reference-01.pklg",
+    "coscam-v11-proraw-flash-01.pklg",
+    "coscam-v11-proraw-reference-01.pklg",
+    "coscam-v12-bayer-flash150-01.pklg",
+    "coscam-v12-bayer-flash90-01.pklg",
+    "coscam-v4-optical-once-01.pklg",
+    "coscam-v4-prepare-only-01.pklg",
+    "coscam-v5-reference4-01.pklg",
+    "coscam-v5-take4-01.pklg",
+    "coscam-v5-take4-repeat2.pklg",
+    "coscam-v6-reference60-01.pklg",
+    "coscam-v6-take60-01.pklg",
+    "coscam-v7-preapi0-reference60-01.pklg",
+    "coscam-v7-preapi0-take60-01.pklg",
+    "coscam-v7-preapi120-reference60-01.pklg",
+    "coscam-v7-preapi120-take60-01.pklg",
+    "coscam-v7-preapi120-take60-repeat2.pklg",
+    "coscam-v7-preapi30-take60-01.pklg",
+    "coscam-v7-preapi60-take60-01.pklg",
+    "coscam-v7-preapi90-take60-01.pklg",
+    "coscam-v8-preview-preapi120-reference15-01.pklg",
+    "coscam-v8-preview-preapi120-reference30-01.pklg",
+    "coscam-v8-preview-preapi120-reference60-01.pklg",
+    "coscam-v8-preview-preapi120-take15-01.pklg",
+    "coscam-v8-preview-preapi120-take15-repeat2-01.pklg",
+    "coscam-v8-preview-preapi120-take30-01.pklg",
+    "coscam-v8-preview-preapi120-take30-repeat2-01.pklg",
+    "coscam-v8-preview-preapi120-take60-01.pklg",
+    "delay-bayer-api60-01.pklg",
+    "delay-bayer-api90-01.pklg",
+    "delay-bayer-api90-r2.pklg",
+    "delay-bayer-api90-r3.pklg",
+    "delay-bayer-reference-01.pklg",
+    "frame-bayer-boundary-01.pklg",
+    "frame-bayer-reference90-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-manual-ttl-mode-roundtrip-01.pklg",
+    "nearest-bayer-firing-01.pklg",
+    "nearest-bayer-firing-repeat2.pklg",
+    "nearest-bayer-firing-repeat3.pklg",
+    "nearest-bayer-reference90-01.pklg",
+    "ordinary10-static01.pklg",
+    "ordinary10-static02.pklg",
+    "ordinary4-static01.pklg",
+    "ordinary4-static02.pklg",
+    "ordinary5-static01.pklg",
+    "ordinary6-static01.pklg",
+    "ordinary7-static01.pklg",
+    "ordinary8-static01.pklg",
+    "ordinary8-static02.pklg",
+    "phase-bayer-early-01.pklg",
+    "phase-bayer-late-01.pklg",
+    "phase-bayer-reference90-01.pklg",
+    "preview-bayer-projected90-01.pklg",
+    "preview-bayer-projected90-r2.pklg",
+    "preview-bayer-projected90-r3.pklg",
+    "preview-bayer-reference90-01.pklg",
+    "projection-bayer-new-01.pklg",
+    "projection-bayer-reference-01.pklg",
+    "projection-bayer-repeat-01.pklg",
+    "projection-bayer-self-01.pklg",
+    "ready-bayer-projected-01.pklg",
+    "ready-bayer-reference-01.pklg",
+    "tolerance-bayer-early-01.pklg",
+    "tolerance-bayer-late-01.pklg",
+    "tolerance-bayer-reference90-01.pklg"
+   ]
+  },
+  "a1": {
+   "count": 78,
+   "byKind": {
+    "coscam-or-dev-build(PairedClockCapture)": 46,
+    "coscam": 30,
+    "official-godox-app": 2
+   },
+   "traces": [
+    "admission-bayer-firing-01.pklg",
+    "admission-bayer-firing-repeat2.pklg",
+    "admission-bayer-firing-repeat3.pklg",
+    "admission-bayer-reference90-01.pklg",
+    "capacity-bayer-projected-01.pklg",
+    "capacity-bayer-reference-01.pklg",
+    "central-bayer-center-01.pklg",
+    "central-bayer-early-01.pklg",
+    "central-bayer-post-reference90-01.pklg",
+    "central-bayer-reference90-01.pklg",
+    "coscam-v10-explicit-ui-shot1-01.pklg",
+    "coscam-v10-explicit-ui-shot2-01.pklg",
+    "coscam-v11-bayer-flash-01.pklg",
+    "coscam-v11-bayer-reference-01.pklg",
+    "coscam-v11-proraw-flash-01.pklg",
+    "coscam-v11-proraw-reference-01.pklg",
+    "coscam-v12-bayer-flash150-01.pklg",
+    "coscam-v12-bayer-flash90-01.pklg",
+    "coscam-v4-optical-once-01.pklg",
+    "coscam-v4-prepare-only-01.pklg",
+    "coscam-v5-reference4-01.pklg",
+    "coscam-v5-take4-repeat2.pklg",
+    "coscam-v6-reference60-01.pklg",
+    "coscam-v6-take60-01.pklg",
+    "coscam-v7-preapi0-reference60-01.pklg",
+    "coscam-v7-preapi0-take60-01.pklg",
+    "coscam-v7-preapi120-reference60-01.pklg",
+    "coscam-v7-preapi120-take60-01.pklg",
+    "coscam-v7-preapi120-take60-repeat2.pklg",
+    "coscam-v7-preapi30-take60-01.pklg",
+    "coscam-v7-preapi60-take60-01.pklg",
+    "coscam-v7-preapi90-take60-01.pklg",
+    "coscam-v8-preview-preapi120-reference15-01.pklg",
+    "coscam-v8-preview-preapi120-reference30-01.pklg",
+    "coscam-v8-preview-preapi120-reference60-01.pklg",
+    "coscam-v8-preview-preapi120-take15-01.pklg",
+    "coscam-v8-preview-preapi120-take15-repeat2-01.pklg",
+    "coscam-v8-preview-preapi120-take30-01.pklg",
+    "coscam-v8-preview-preapi120-take30-repeat2-01.pklg",
+    "coscam-v8-preview-preapi120-take60-01.pklg",
+    "delay-bayer-api60-01.pklg",
+    "delay-bayer-api90-01.pklg",
+    "delay-bayer-api90-r2.pklg",
+    "delay-bayer-api90-r3.pklg",
+    "delay-bayer-reference-01.pklg",
+    "frame-bayer-boundary-01.pklg",
+    "frame-bayer-reference90-01.pklg",
+    "godox-power-step-and-restore-02.pklg",
+    "nearest-bayer-firing-01.pklg",
+    "nearest-bayer-firing-repeat2.pklg",
+    "nearest-bayer-firing-repeat3.pklg",
+    "nearest-bayer-reference90-01.pklg",
+    "ordinary10-static01.pklg",
+    "ordinary10-static02.pklg",
+    "ordinary4-static01.pklg",
+    "ordinary4-static02.pklg",
+    "ordinary5-static01.pklg",
+    "ordinary6-static01.pklg",
+    "ordinary7-static01.pklg",
+    "ordinary8-static01.pklg",
+    "ordinary8-static02.pklg",
+    "phase-bayer-early-01.pklg",
+    "phase-bayer-late-01.pklg",
+    "phase-bayer-reference90-01.pklg",
+    "preview-bayer-projected90-01.pklg",
+    "preview-bayer-projected90-r2.pklg",
+    "preview-bayer-projected90-r3.pklg",
+    "preview-bayer-reference90-01.pklg",
+    "projection-bayer-new-01.pklg",
+    "projection-bayer-reference-01.pklg",
+    "projection-bayer-repeat-01.pklg",
+    "projection-bayer-self-01.pklg",
+    "ready-bayer-projected-01.pklg",
+    "ready-bayer-reference-01.pklg",
+    "tolerance-bayer-early-01.pklg",
+    "tolerance-bayer-late-01.pklg",
+    "tolerance-bayer-reference90-01.pklg"
+   ]
+  },
+  "bd": {
+   "count": 9,
+   "byKind": {
+    "official-godox-app": 9
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "e115031131071127025359374e4e2e30302aa208839000d9": {
+   "count": 9,
+   "byKind": {
+    "official-godox-app": 9
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "e1b519b131071127025359374e4e2e30302aa20830d5b7895e6f747a5a2bbef2888aeccb791978196633882026200622773698185214e3990dc21d47a3dceb7d8002ae2ad0cf26cee7667530f3d2d4838f3921369fd3bbef8a8ae17b41c0ba55e256f3d3bcb64469afc01f8986f118106142ac441810e2d93ee61f3aa48b5aa57a3710c45bc27bf2134597955e19d76a1bdfbcd114d385816069f9099b8e1cbe1cc164c0f5e8441b041704ec04c1d1a9610c0bc4a890000e": {
+   "count": 9,
+   "byKind": {
+    "official-godox-app": 9
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "e145064105e1e503e35e78eb215a8516c8dae5330ed4385cc7ed63714f6700c2506af0d261d1a53ab085bb2a9064f7be6b72c32b0916d7232d096d5c2c5893bbfc3e1baf2090002a": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "official-baseline-continuous-01.pklg"
+   ]
+  },
+  "b0070201011e4600250402020300d4": {
+   "count": 2,
+   "byKind": {
+    "official-godox-app": 2
+   },
+   "traces": [
+    "godox-exposure-ui-controls-01.pklg",
+    "official-baseline-continuous-01.pklg"
+   ]
+  },
+  "a3": {
+   "count": 13,
+   "byKind": {
+    "official-godox-app": 13
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "b006030015": {
+   "count": 9,
+   "byKind": {
+    "official-godox-app": 9
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "c001ea": {
+   "count": 9,
+   "byKind": {
+    "official-godox-app": 9
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-exposure-ui-controls-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "e1450641f2ec390cf17cb978bc6af8119ab4441abd1263677ef297fd41e37aefd6135fdab68e8d6a0395ada19d90cf528a28ede7484ba58f66a832db9806b9167a189664879000b6": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "official-baseline-continuous-01.pklg"
+   ]
+  },
+  "b0070200011e460025040202030001": {
+   "count": 7,
+   "byKind": {
+    "official-godox-app": 7
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg",
+    "godox-power-readback-reference-01.pklg",
+    "godox-shutter-setting-roundtrip-01.pklg",
+    "godox-wall-positive60-iso100.pklg",
+    "official-baseline-continuous-01.pklg",
+    "official-lens-continuous-03.pklg",
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "e1450641420a1326e24b8fd1594f1ef2ab4b0688d6718d13c1df895f0c6c45eab587ddc7d630763ab3fb711aee40918a070553f0162394c39c68fde6c7e3e2c116f9be626b9000f7": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "official-lens-continuous-03.pklg"
+   ]
+  },
+  "e14506412947e549cbb46ffd2b84b62180a8ff9598161e3fb24f8bf5ab6c9686fcd6da11a4d5741f64b2dce877fdeec196405ebaeae09c99f8941b9435e67efb8b5a98b82c900080": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "official-settings-continuous-02.pklg"
+   ]
+  },
+  "e1450641882a5fe6a4708f24dfe2ab23d982bd2edd3b9a70497f909cee25de25147340d9ebf1fdf1eb8f2b6d2285c999d849f0058438739ccdbb6e3f3977a09048f20ca71a90000b": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "godox-a2-connect-success-01.pklg"
+   ]
+  },
+  "e145064123555b83adaed99a7a06b1f4bac36d582f119234aceb30cac02e11427c9b725aff7003e3530a0728f26262a79d06a4f10ef5e298fdf5316e93607571e204e0b89690008f": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "godox-exposure-ui-controls-01.pklg"
+   ]
+  },
+  "e14506414c0775f7ef6e72b73bcec6f2a66d7a8ed168fda689ea679d88efbcfd433d795a8450ca7e94a29d6d8e18a433bf26ce05a479647fe3b2b94ee6877f2f2bcb6feaf59000b3": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "godox-power-readback-reference-01.pklg"
+   ]
+  },
+  "e1450641f5d23a4f82b54d98fbd2e675d821aa67c2e4d362d1002ae025f66c66d8defa046faf0b03232ffdbfbd2f002595e82fc601adc524b721d819741bf93dbaec1dea61900091": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "godox-shutter-setting-roundtrip-01.pklg"
+   ]
+  },
+  "e14506414dc8ae15b31b4fa32f9f6fe249bd06f458fa5e18025474b04dba42ac732d9cba636f4d99d2c4cf7df2249111c4447a3238eebde0d42dd287ae4058a05fcb526266900043": {
+   "count": 1,
+   "byKind": {
+    "official-godox-app": 1
+   },
+   "traces": [
+    "godox-wall-positive60-iso100.pklg"
+   ]
+  }
+ },
+ "A0FamilyOfficialOccurrences": {
+  "a00146a9": [
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-power-step-and-restore-02.pklg",
+    "frameIndex": 1858,
+    "pklgTime": 1792887008.357,
+    "conn": 1030,
+    "attOpcode": "52"
+   }
+  ],
+  "a00135b3": [
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-power-step-and-restore-02.pklg",
+    "frameIndex": 1608,
+    "pklgTime": 1792887005.984,
+    "conn": 1030,
+    "attOpcode": "52"
+   }
+  ],
+  "a0040193": [
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-exposure-ui-controls-01.pklg",
+    "frameIndex": 1339,
+    "pklgTime": 1792902699.399,
+    "conn": 1030,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-exposure-ui-controls-01.pklg",
+    "frameIndex": 8931,
+    "pklgTime": 1792902772.608,
+    "conn": 1030,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-manual-ttl-mode-roundtrip-01.pklg",
+    "frameIndex": 1186,
+    "pklgTime": 1792887140.661,
+    "conn": 1030,
+    "attOpcode": "52"
+   }
+  ],
+  "a00400cd": [
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-exposure-ui-controls-01.pklg",
+    "frameIndex": 3663,
+    "pklgTime": 1792902721.318,
+    "conn": 1030,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-manual-ttl-mode-roundtrip-01.pklg",
+    "frameIndex": 991,
+    "pklgTime": 1792887138.812,
+    "conn": 1030,
+    "attOpcode": "52"
+   }
+  ],
+  "a00300a3": [
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/A2OfficialTransport-v1/OfficialComparisonSession-20261025-v1/PrivateTraces/official-baseline-continuous-01.pklg",
+    "frameIndex": 9891,
+    "pklgTime": 1792968970.42,
+    "conn": 1027,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/A2OfficialTransport-v1/OfficialComparisonSession-20261025-v1/PrivateTraces/official-baseline-continuous-01.pklg",
+    "frameIndex": 9897,
+    "pklgTime": 1792968970.45,
+    "conn": 1027,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/A2OfficialTransport-v1/OfficialComparisonSession-20261025-v1/PrivateTraces/official-baseline-continuous-01.pklg",
+    "frameIndex": 65215,
+    "pklgTime": 1792969516.182,
+    "conn": 1027,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/A2OfficialTransport-v1/OfficialComparisonSession-20261025-v1/PrivateTraces/official-lens-continuous-03.pklg",
+    "frameIndex": 7632,
+    "pklgTime": 1792971456.442,
+    "conn": 1027,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/A2OfficialTransport-v1/OfficialComparisonSession-20261025-v1/PrivateTraces/official-settings-continuous-02.pklg",
+    "frameIndex": 4731,
+    "pklgTime": 1792970190.856,
+    "conn": 1027,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-a2-connect-success-01.pklg",
+    "frameIndex": 5594,
+    "pklgTime": 1792883364.556,
+    "conn": 1030,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-exposure-ui-controls-01.pklg",
+    "frameIndex": 1333,
+    "pklgTime": 1792902699.368,
+    "conn": 1030,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-exposure-ui-controls-01.pklg",
+    "frameIndex": 8954,
+    "pklgTime": 1792902772.79,
+    "conn": 1030,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-power-readback-reference-01.pklg",
+    "frameIndex": 378,
+    "pklgTime": 1792886818.443,
+    "conn": 1030,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-shutter-setting-roundtrip-01.pklg",
+    "frameIndex": 2444,
+    "pklgTime": 1792892372.148,
+    "conn": 1030,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-wall-positive60-iso100.pklg",
+    "frameIndex": 650,
+    "pklgTime": 1792896596.364,
+    "conn": 1030,
+    "attOpcode": "52"
+   }
+  ],
+  "a00301fd": [
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-exposure-ui-controls-01.pklg",
+    "frameIndex": 1327,
+    "pklgTime": 1792902699.339,
+    "conn": 1030,
+    "attOpcode": "52"
+   },
+   {
+    "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-exposure-ui-controls-01.pklg",
+    "frameIndex": 3669,
+    "pklgTime": 1792902721.343,
+    "conn": 1030,
+    "attOpcode": "52"
+   }
+  ]
+ },
+ "checksum": {
+  "rule": "CRC-8/MAXIM (Dallas 1-Wire): poly 0x31, init 0x00, refin=refout=true, xorout 0x00, computed over all bytes except the last; last byte = CRC",
+  "distinctFramesTested": 34,
+  "distinctFramesFitting": 34,
+  "distinctA0FramesFitting": 6,
+  "fullSearch": "all 256 polys x 256 inits x reflected/non-reflected, xorout derived; survivors: [{\"poly\": \"0x31\", \"init\": \"0x00\", \"refin_refout\": true, \"xorout\": \"0x00\", \"fitsShort\": 14, \"fitsAll\": 34, \"total\": 34, \"failing\": []}, {\"poly\": \"0x31\", \"init\": \"0xEF\", \"refin_refout\": true, \"xorout\": \"0xF7\", \"fitsShort\": 14, \"fitsAll\": 34, \"total\": 34, \"failing\": []}]",
+  "secondSurvivorEquivalentForAllLengths1to256": true,
+  "simpleArithmeticRejected": {
+   "sum": {
+    "bestAdditiveConstFits": 2,
+    "bestXorConstFits": 2,
+    "of": 14
+   },
+   "xor": {
+    "bestAdditiveConstFits": 2,
+    "bestXorConstFits": 1,
+    "of": 14
+   },
+   "twos_complement_sum": {
+    "bestAdditiveConstFits": 1,
+    "bestXorConstFits": 1,
+    "of": 14
+   },
+   "ones_complement_sum": {
+    "bestAdditiveConstFits": 1,
+    "bestXorConstFits": 2,
+    "of": 14
+   }
+  },
+  "note": "Single-byte ACKs (A1/A3/A4/BD) carry no checksum and were excluded."
+ },
+ "powerEncoding": {
+  "frame": "A0 01 <v> <crc8maxim(A0 01 v)>; ACK notification A1 on FEC8",
+  "rule": "v = stops below full power x 10 (tenths of a stop); 1/128 = 7.0 -> 70 = 0x46; \"1/64 +0.7\" = 6-0.7 = 5.3 stops -> 53 = 0x35",
+  "supportingPowerValues": 2,
+  "strength": "Two independent power values from the official app (0x46 many times, 0x35 once) both fit; a 2-point fit cannot exclude other monotone mappings (e.g. an offset/scale that coincides at these two points is ruled out only for linear maps: linear fit through (7.0,70),(5.3,53) is exactly v=10*stops). Range limits and exact 1/3-step set are unverified.",
+  "corroboration": "Unsolicited FEC8 status B0 07 02 0x 01 1E 46 00 25 04 02 02 03 00 <crc> carries 0x46 at byte 6 in all 9 official connect sequences, when the UI was at 1/128 (HYPOTHESIS: byte 6 = current power readback)."
+ },
+ "otherA0Commands": {
+  "A0 04 00 CD": "mode TTL (official godox-manual-ttl-mode-roundtrip-01: UI TTL \"0.0\"), ACK A4",
+  "A0 04 01 93": "mode M, ACK A4",
+  "A0 03 00 A3 / A0 03 01 FD": "unknown boolean setting (sent by official app at connect and in exposure-ui-controls), ACK A3; semantics unverified"
+ },
+ "powerTable": [
+  {
+   "uiLabel": "1/1",
+   "stopsBelowFull": 0.0,
+   "value": 0,
+   "valueHex": "00",
+   "payloadHex": "A0010032",
+   "crc8Maxim": "32",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/2 +0.7",
+   "stopsBelowFull": 0.3,
+   "value": 3,
+   "valueHex": "03",
+   "payloadHex": "A00103D0",
+   "crc8Maxim": "D0",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/2 +0.3",
+   "stopsBelowFull": 0.7,
+   "value": 7,
+   "valueHex": "07",
+   "payloadHex": "A00107B1",
+   "crc8Maxim": "B1",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/2",
+   "stopsBelowFull": 1.0,
+   "value": 10,
+   "valueHex": "0A",
+   "payloadHex": "A0010A4C",
+   "crc8Maxim": "4C",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/4 +0.7",
+   "stopsBelowFull": 1.3,
+   "value": 13,
+   "valueHex": "0D",
+   "payloadHex": "A0010DCF",
+   "crc8Maxim": "CF",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/4 +0.3",
+   "stopsBelowFull": 1.7,
+   "value": 17,
+   "valueHex": "11",
+   "payloadHex": "A00111F1",
+   "crc8Maxim": "F1",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/4",
+   "stopsBelowFull": 2.0,
+   "value": 20,
+   "valueHex": "14",
+   "payloadHex": "A00114CE",
+   "crc8Maxim": "CE",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/8 +0.7",
+   "stopsBelowFull": 2.3,
+   "value": 23,
+   "valueHex": "17",
+   "payloadHex": "A001172C",
+   "crc8Maxim": "2C",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/8 +0.3",
+   "stopsBelowFull": 2.7,
+   "value": 27,
+   "valueHex": "1B",
+   "payloadHex": "A0011B8F",
+   "crc8Maxim": "8F",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/8",
+   "stopsBelowFull": 3.0,
+   "value": 30,
+   "valueHex": "1E",
+   "payloadHex": "A0011EB0",
+   "crc8Maxim": "B0",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/16 +0.7",
+   "stopsBelowFull": 3.3,
+   "value": 33,
+   "valueHex": "21",
+   "payloadHex": "A001214F",
+   "crc8Maxim": "4F",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/16 +0.3",
+   "stopsBelowFull": 3.7,
+   "value": 37,
+   "valueHex": "25",
+   "payloadHex": "A001252E",
+   "crc8Maxim": "2E",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/16",
+   "stopsBelowFull": 4.0,
+   "value": 40,
+   "valueHex": "28",
+   "payloadHex": "A00128D3",
+   "crc8Maxim": "D3",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/32 +0.7",
+   "stopsBelowFull": 4.3,
+   "value": 43,
+   "valueHex": "2B",
+   "payloadHex": "A0012B31",
+   "crc8Maxim": "31",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/32 +0.3",
+   "stopsBelowFull": 4.7,
+   "value": 47,
+   "valueHex": "2F",
+   "payloadHex": "A0012F50",
+   "crc8Maxim": "50",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/32",
+   "stopsBelowFull": 5.0,
+   "value": 50,
+   "valueHex": "32",
+   "payloadHex": "A0013230",
+   "crc8Maxim": "30",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/64 +0.7",
+   "stopsBelowFull": 5.3,
+   "value": 53,
+   "valueHex": "35",
+   "payloadHex": "A00135B3",
+   "crc8Maxim": "B3",
+   "confidence": "OBSERVED-in-official-trace",
+   "observations": [
+    {
+     "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-power-step-and-restore-02.pklg",
+     "frameIndex": 1608,
+     "pklgTime": 1792887005.984,
+     "conn": 1030,
+     "attOpcode": "52"
+    }
+   ]
+  },
+  {
+   "uiLabel": "1/64 +0.3",
+   "stopsBelowFull": 5.7,
+   "value": 57,
+   "valueHex": "39",
+   "payloadHex": "A0013910",
+   "crc8Maxim": "10",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/64",
+   "stopsBelowFull": 6.0,
+   "value": 60,
+   "valueHex": "3C",
+   "payloadHex": "A0013C2F",
+   "crc8Maxim": "2F",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/128 +0.7",
+   "stopsBelowFull": 6.3,
+   "value": 63,
+   "valueHex": "3F",
+   "payloadHex": "A0013FCD",
+   "crc8Maxim": "CD",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/128 +0.3",
+   "stopsBelowFull": 6.7,
+   "value": 67,
+   "valueHex": "43",
+   "payloadHex": "A0014396",
+   "crc8Maxim": "96",
+   "confidence": "DERIVED (value=tenths-of-stop-below-full fits 2 observed power values; CRC-8/MAXIM fits 34/34 distinct frames)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/128",
+   "stopsBelowFull": 7.0,
+   "value": 70,
+   "valueHex": "46",
+   "payloadHex": "A00146A9",
+   "crc8Maxim": "A9",
+   "confidence": "OBSERVED-in-official-trace",
+   "observations": [
+    {
+     "trace": "<local-archive>/2026-10-10/task-2/FlashSyncEvidenceLab-20261023-v1/RunnerProfileRenewal-20261024-v1/AuthorizedResume-20261024-v1/PrivateTraces/godox-power-step-and-restore-02.pklg",
+     "frameIndex": 1858,
+     "pklgTime": 1792887008.357,
+     "conn": 1030,
+     "attOpcode": "52"
+    }
+   ]
+  },
+  {
+   "uiLabel": "1/256 +0.7",
+   "stopsBelowFull": 7.3,
+   "value": 73,
+   "valueHex": "49",
+   "payloadHex": "A00149E8",
+   "crc8Maxim": "E8",
+   "confidence": "HYPOTHESIS (outside observed UI range; 1/256 support by A2 unverified)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/256 +0.3",
+   "stopsBelowFull": 7.7,
+   "value": 77,
+   "valueHex": "4D",
+   "payloadHex": "A0014D89",
+   "crc8Maxim": "89",
+   "confidence": "HYPOTHESIS (outside observed UI range; 1/256 support by A2 unverified)",
+   "observations": []
+  },
+  {
+   "uiLabel": "1/256",
+   "stopsBelowFull": 8.0,
+   "value": 80,
+   "valueHex": "50",
+   "payloadHex": "A00150E9",
+   "crc8Maxim": "E9",
+   "confidence": "HYPOTHESIS (outside observed UI range; 1/256 support by A2 unverified)",
+   "observations": []
+  }
+ ]
+}

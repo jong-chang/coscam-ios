@@ -1,0 +1,353 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000000000000000000001 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = B00000000000000000000002 /* GoogleSignIn */; };
+		D00000000000000000000001 /* Vendor/MediaPipe/MediaPipeTasksCommon/frameworks/MediaPipeTasksCommon.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00000000000000000000003 /* Vendor/MediaPipe/MediaPipeTasksCommon/frameworks/MediaPipeTasksCommon.xcframework */; };
+		D00000000000000000000002 /* Vendor/MediaPipe/MediaPipeTasksVision/frameworks/MediaPipeTasksVision.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00000000000000000000004 /* Vendor/MediaPipe/MediaPipeTasksVision/frameworks/MediaPipeTasksVision.xcframework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000007 /* CosplayCamera.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = CosplayCamera.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D00000000000000000000003 /* Vendor/MediaPipe/MediaPipeTasksCommon/frameworks/MediaPipeTasksCommon.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = Vendor/MediaPipe/MediaPipeTasksCommon/frameworks/MediaPipeTasksCommon.xcframework; sourceTree = "<group>"; };
+		D00000000000000000000004 /* Vendor/MediaPipe/MediaPipeTasksVision/frameworks/MediaPipeTasksVision.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = Vendor/MediaPipe/MediaPipeTasksVision/frameworks/MediaPipeTasksVision.xcframework; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A00000000000000000000006 /* CosplayCamera */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = CosplayCamera; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A0000000000000000000000A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000001 /* GoogleSignIn in Frameworks */,
+				D00000000000000000000001 /* Vendor/MediaPipe/MediaPipeTasksCommon/frameworks/MediaPipeTasksCommon.xcframework in Frameworks */,
+				D00000000000000000000002 /* Vendor/MediaPipe/MediaPipeTasksVision/frameworks/MediaPipeTasksVision.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000003 = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000006 /* CosplayCamera */,
+				D00000000000000000000003 /* Vendor/MediaPipe/MediaPipeTasksCommon/frameworks/MediaPipeTasksCommon.xcframework */,
+				D00000000000000000000004 /* Vendor/MediaPipe/MediaPipeTasksVision/frameworks/MediaPipeTasksVision.xcframework */,
+				A00000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000007 /* CosplayCamera.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000005 /* CosplayCamera */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000008 /* Build configuration list for PBXNativeTarget "CosplayCamera" */;
+			buildPhases = (
+				A00000000000000000000009 /* Sources */,
+				A0000000000000000000000A /* Frameworks */,
+				A0000000000000000000000B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A00000000000000000000006 /* CosplayCamera */,
+				D00000000000000000000003 /* Vendor/MediaPipe/MediaPipeTasksCommon/frameworks/MediaPipeTasksCommon.xcframework */,
+				D00000000000000000000004 /* Vendor/MediaPipe/MediaPipeTasksVision/frameworks/MediaPipeTasksVision.xcframework */,
+			);
+			name = CosplayCamera;
+			packageProductDependencies = (
+				B00000000000000000000002 /* GoogleSignIn */,
+			);
+			productName = CosplayCamera;
+			productReference = A00000000000000000000007 /* CosplayCamera.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = A00000000000000000000002 /* Build configuration list for PBXProject "CosplayCamera" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ja,
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000003;
+			packageReferences = (
+				B00000000000000000000003 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
+			productRefGroup = A00000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000000000000000000005 /* CosplayCamera */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A0000000000000000000000B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTLLINKER_FLAGS = "$(inherited) -cikernel";
+				MTL_COMPILER_FLAGS = "$(inherited) -fcikernel";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A00000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTLLINKER_FLAGS = "$(inherited) -cikernel";
+				MTL_COMPILER_FLAGS = "$(inherited) -fcikernel";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A00000000000000000000012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) $(COSCAM_A2_SESSION_RESEARCH_FLAG)";
+				COSCAM_A2_SESSION_RESEARCH_FLAG = "COSCAM_A2_BOUNDED_SESSION_TRIAL COSCAM_A2_NATIVE_PAIR_TRIAL COSCAM_A2_CONTINUOUS_OWNER_TRIAL COSCAM_A2_NORMAL_WARM_SAVED COSCAM_A2_CLOCK_CAUSAL_OBSERVATION";
+				CURRENT_PROJECT_VERSION = 31.0.1;
+				MARKETING_VERSION = 0.31.1;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "COS CAM";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "外部フラッシュのトリガーに接続し、光量調整と発光の指示を送ります。";
+				INFOPLIST_KEY_NSCameraUsageDescription = "コスプレ写真を撮影するためにカメラを使います。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "撮影した写真を写真ライブラリに保存します。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "撮影セットの写真を表示・共有し、写真アプリのお気に入りの変更や写真の削除を行います。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				"OTHER_LDFLAGS[sdk=iphoneos*]" = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Accelerate,
+					"-framework",
+					CoreMedia,
+					"-framework",
+					AssetsLibrary,
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					CoreGraphics,
+					"-framework",
+					CoreImage,
+					"-framework",
+					QuartzCore,
+					"-framework",
+					AVFoundation,
+					"-framework",
+					CoreVideo,
+					"-ObjC",
+					"-force_load",
+					"\"$(SRCROOT)/Vendor/MediaPipe/MediaPipeTasksCommon/frameworks/graph_libraries/libMediaPipeTasksCommon_device_graph.a\"",
+				);
+				"OTHER_LDFLAGS[sdk=iphonesimulator*]" = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Accelerate,
+					"-framework",
+					CoreMedia,
+					"-framework",
+					AssetsLibrary,
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					CoreGraphics,
+					"-framework",
+					CoreImage,
+					"-framework",
+					QuartzCore,
+					"-framework",
+					AVFoundation,
+					"-framework",
+					CoreVideo,
+					"-ObjC",
+					"-force_load",
+					"\"$(SRCROOT)/Vendor/MediaPipe/MediaPipeTasksCommon/frameworks/graph_libraries/libMediaPipeTasksCommon_simulator_graph.a\"",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = jp.motoki.cosplaycamera.prototype;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00000000000000000000013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) $(COSCAM_A2_SESSION_RESEARCH_FLAG)";
+				COSCAM_A2_SESSION_RESEARCH_FLAG = "COSCAM_A2_BOUNDED_SESSION_TRIAL COSCAM_A2_NATIVE_PAIR_TRIAL COSCAM_A2_CONTINUOUS_OWNER_TRIAL COSCAM_A2_NORMAL_WARM_SAVED COSCAM_A2_CLOCK_CAUSAL_OBSERVATION";
+				CURRENT_PROJECT_VERSION = 31.0.1;
+				MARKETING_VERSION = 0.31.1;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "COS CAM";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "外部フラッシュのトリガーに接続し、光量調整と発光の指示を送ります。";
+				INFOPLIST_KEY_NSCameraUsageDescription = "コスプレ写真を撮影するためにカメラを使います。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "撮影した写真を写真ライブラリに保存します。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "撮影セットの写真を表示・共有し、写真アプリのお気に入りの変更や写真の削除を行います。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				"OTHER_LDFLAGS[sdk=iphoneos*]" = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Accelerate,
+					"-framework",
+					CoreMedia,
+					"-framework",
+					AssetsLibrary,
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					CoreGraphics,
+					"-framework",
+					CoreImage,
+					"-framework",
+					QuartzCore,
+					"-framework",
+					AVFoundation,
+					"-framework",
+					CoreVideo,
+					"-ObjC",
+					"-force_load",
+					"\"$(SRCROOT)/Vendor/MediaPipe/MediaPipeTasksCommon/frameworks/graph_libraries/libMediaPipeTasksCommon_device_graph.a\"",
+				);
+				"OTHER_LDFLAGS[sdk=iphonesimulator*]" = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Accelerate,
+					"-framework",
+					CoreMedia,
+					"-framework",
+					AssetsLibrary,
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					CoreGraphics,
+					"-framework",
+					CoreImage,
+					"-framework",
+					QuartzCore,
+					"-framework",
+					AVFoundation,
+					"-framework",
+					CoreVideo,
+					"-ObjC",
+					"-force_load",
+					"\"$(SRCROOT)/Vendor/MediaPipe/MediaPipeTasksCommon/frameworks/graph_libraries/libMediaPipeTasksCommon_simulator_graph.a\"",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = jp.motoki.cosplaycamera.prototype;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000002 /* Build configuration list for PBXProject "CosplayCamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000010 /* Debug */,
+				A00000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000008 /* Build configuration list for PBXNativeTarget "CosplayCamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000012 /* Debug */,
+				A00000000000000000000013 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B00000000000000000000003 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B00000000000000000000002 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B00000000000000000000003 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A00000000000000000000001 /* Project object */;
+}

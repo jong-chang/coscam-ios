@@ -1,0 +1,13 @@
+[
+  {"name": "ffe1PerRole", "file": "A2GroupCaptureTransport.swift", "expected": 1, "needle": "secondBCDValue==(UInt64(p.peers[n.role].targetTag)+UInt64(roleFireDelay(n.role)))*1000"},
+  {"name": "wireTagPerRole", "file": "A2GroupCaptureTransport.swift", "expected": 1, "needle": "wireTag($0.tag,delay:roleFireDelay($0.role))"},
+  {"name": "uniformWireTagLeft", "file": "A2GroupCaptureTransport.swift", "expected": 0, "needle": "delay:fireDelayMs)"},
+  {"name": "cameraPassesRoles", "file": "CameraModel.swift", "expected": 2, "needle": "fireDelayMs:r25FireDelayMs,roleFireDelayMs:r30RoleDelaysMs"},
+  {"name": "externalPassesRoles", "file": "ExternalFlash.swift", "expected": 1, "needle": "prepareSettings(power:power,fireDelayMs:fireDelayMs,roleFireDelayMs:roleFireDelayMs)"},
+  {"name": "fireHostPerRole", "file": "CameraModel.swift", "expected": 2, "needle": "transport?.roleFireDelay(r.request.role)"},
+  {"name": "uniformFireHostLeft", "file": "CameraModel.swift", "expected": 0, "needle": "transport?.fireDelayMs"},
+  {"name": "osFloorUsed", "file": "CameraModel.swift", "expected": 1, "needle": "A2OrdinaryHardwareEnvelope.accepts(machine:identity.machine,major:identity.major,minor:identity.minor,patch:identity.patch)"},
+  {"name": "osBuildLiteralOutsideEnvelope", "file": "CameraModel.swift", "expected": 0, "needle": "24A446"},
+  {"name": "osEvidenceRecorded", "file": "CameraModel.swift", "expected": 1, "needle": "normalConfiguration[\"hardwareOS\"]=A2OrdinaryHardwareEnvelope.evidence(machine:identity.machine,"},
+  {"name": "osBuildNoLongerRequired", "file": "CameraModel.swift", "expected": 0, "needle": "guard sysctlbyname(\"kern.osversion\""}
+]

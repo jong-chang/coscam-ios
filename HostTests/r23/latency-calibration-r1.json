@@ -1,0 +1,4024 @@
+{
+ "schema": "r23v2-latency-calibration-v1",
+ "results": 85,
+ "probes": 255,
+ "physicalLanes": 213,
+ "latencyMs": {
+  "min": 17.803957998694386,
+  "p10": 25.052166000023135,
+  "median": 28.569207999680657,
+  "p90": 29.70320799977344,
+  "p99": 57.465083000352024,
+  "max": 72.93654199929733
+ },
+ "learnerReplay": {
+  "probes": 255,
+  "slow": 0,
+  "slowAfterFire": 0,
+  "examples": []
+ },
+ "ffe1": {
+  "takes": 85,
+  "roleFires": 255,
+  "missingReports": 0
+ },
+ "rows": [
+  {
+   "file": "NormalWarmAuthorizationDispositionR16-v1/DeviceAcceptance/NormalCollection-v1/Runs/A8637CC2-28BB-4874-A790-A859BAEB832C/result.json",
+   "runID": "A8637CC2-28BB-4874-A790-A859BAEB832C",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "6B1FFA19-2AA7-4ABD-A3BD-2FE024E30F88",
+   "returnedHost": 654318.708848833,
+   "a1Host": 654318.737570583,
+   "latencyMs": 28.7217500153929,
+   "fireHost": 654319.051880708
+  },
+  {
+   "file": "NormalWarmAuthorizationDispositionR16-v1/DeviceAcceptance/NormalCollection-v1/Runs/A8637CC2-28BB-4874-A790-A859BAEB832C/result.json",
+   "runID": "A8637CC2-28BB-4874-A790-A859BAEB832C",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "F8C3EC9C-D494-46C0-A9DF-63C7CFB1F16A",
+   "returnedHost": 654318.724136125,
+   "a1Host": 654318.747226875,
+   "latencyMs": 23.090750095434487,
+   "fireHost": 654319.049267208
+  },
+  {
+   "file": "NormalWarmAuthorizationDispositionR16-v1/DeviceAcceptance/NormalCollection-v1/Runs/A8637CC2-28BB-4874-A790-A859BAEB832C/result.json",
+   "runID": "A8637CC2-28BB-4874-A790-A859BAEB832C",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "4183DAF3-E574-42AB-BD56-048F07925FBD",
+   "returnedHost": 654318.72546225,
+   "a1Host": 654318.764359666,
+   "latencyMs": 38.8974160887301,
+   "fireHost": 654319.046598541
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/DeviceAcceptance/NormalCollection-v1/Runs/989E3F7D-F3EE-4E12-87C3-D305A95E2A56/result.json",
+   "runID": "989E3F7D-F3EE-4E12-87C3-D305A95E2A56",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "ACA11B2B-FFED-406D-9960-D12F9A668C85",
+   "returnedHost": 671222.980133833,
+   "a1Host": 671223.008210541,
+   "latencyMs": 28.076707967557013,
+   "fireHost": 671223.297917541
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/DeviceAcceptance/NormalCollection-v1/Runs/989E3F7D-F3EE-4E12-87C3-D305A95E2A56/result.json",
+   "runID": "989E3F7D-F3EE-4E12-87C3-D305A95E2A56",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "9D769076-D213-400B-ACCC-77AC5A451204",
+   "returnedHost": 671222.984193625,
+   "a1Host": 671223.010753125,
+   "latencyMs": 26.559499907307327,
+   "fireHost": 671223.304193291
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/DeviceAcceptance/NormalCollection-v1/Runs/989E3F7D-F3EE-4E12-87C3-D305A95E2A56/result.json",
+   "runID": "989E3F7D-F3EE-4E12-87C3-D305A95E2A56",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "C80B85BB-E3B2-4A07-9B4F-70985A323D73",
+   "returnedHost": 671222.988093041,
+   "a1Host": 671223.012969375,
+   "latencyMs": 24.876334005966783,
+   "fireHost": 671223.301143166
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/DeviceAcceptance/NormalCollection-v1/Runs/B7981C9A-164E-40DD-A9CE-6A364A218F3A/result.json",
+   "runID": "B7981C9A-164E-40DD-A9CE-6A364A218F3A",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "ACA11B2B-FFED-406D-9960-D12F9A668C85",
+   "returnedHost": 671226.263522208,
+   "a1Host": 671226.292800375,
+   "latencyMs": 29.27816705778241,
+   "fireHost": 671226.595145833
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/DeviceAcceptance/NormalCollection-v1/Runs/B7981C9A-164E-40DD-A9CE-6A364A218F3A/result.json",
+   "runID": "B7981C9A-164E-40DD-A9CE-6A364A218F3A",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "9D769076-D213-400B-ACCC-77AC5A451204",
+   "returnedHost": 671226.266937958,
+   "a1Host": 671226.2952195,
+   "latencyMs": 28.281542006880045,
+   "fireHost": 671226.601663458
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/DeviceAcceptance/NormalCollection-v1/Runs/B7981C9A-164E-40DD-A9CE-6A364A218F3A/result.json",
+   "runID": "B7981C9A-164E-40DD-A9CE-6A364A218F3A",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "C80B85BB-E3B2-4A07-9B4F-70985A323D73",
+   "returnedHost": 671226.270093708,
+   "a1Host": 671226.298368166,
+   "latencyMs": 28.274458018131554,
+   "fireHost": 671226.598344416
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/DeviceAcceptance/NormalCollection-v1/Runs/DB621AB6-C574-4896-BCF0-8F3BD255A1DF/result.json",
+   "runID": "DB621AB6-C574-4896-BCF0-8F3BD255A1DF",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "C80B85BB-E3B2-4A07-9B4F-70985A323D73",
+   "returnedHost": 671219.685022125,
+   "a1Host": 671219.713172875,
+   "latencyMs": 28.150749974884093,
+   "fireHost": 671220.02903775
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/DeviceAcceptance/NormalCollection-v1/Runs/DB621AB6-C574-4896-BCF0-8F3BD255A1DF/result.json",
+   "runID": "DB621AB6-C574-4896-BCF0-8F3BD255A1DF",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "ACA11B2B-FFED-406D-9960-D12F9A668C85",
+   "returnedHost": 671219.693629416,
+   "a1Host": 671219.722641666,
+   "latencyMs": 29.012249899096787,
+   "fireHost": 671220.026570458
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/DeviceAcceptance/NormalCollection-v1/Runs/DB621AB6-C574-4896-BCF0-8F3BD255A1DF/result.json",
+   "runID": "DB621AB6-C574-4896-BCF0-8F3BD255A1DF",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "9D769076-D213-400B-ACCC-77AC5A451204",
+   "returnedHost": 671219.695938833,
+   "a1Host": 671219.725162083,
+   "latencyMs": 29.223249992355704,
+   "fireHost": 671220.031716541
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/4CDF5A03-95BF-4229-8CC6-D038D7D2CD48/result.json",
+   "runID": "4CDF5A03-95BF-4229-8CC6-D038D7D2CD48",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "B40FB1DD-4882-4318-BA62-0258D277DEA8",
+   "returnedHost": 674286.86500575,
+   "a1Host": 674286.893722083,
+   "latencyMs": 28.71633297763765,
+   "fireHost": 674287.543203125
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/4CDF5A03-95BF-4229-8CC6-D038D7D2CD48/result.json",
+   "runID": "4CDF5A03-95BF-4229-8CC6-D038D7D2CD48",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "76D6A9A8-E1E8-4B66-B19B-8C37B1929F75",
+   "returnedHost": 674286.867807583,
+   "a1Host": 674286.896128333,
+   "latencyMs": 28.320750105194747,
+   "fireHost": 674287.538014083
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/4CDF5A03-95BF-4229-8CC6-D038D7D2CD48/result.json",
+   "runID": "4CDF5A03-95BF-4229-8CC6-D038D7D2CD48",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "16F932C8-D92A-45C5-ABA4-DD011B5314D0",
+   "returnedHost": 674286.877228291,
+   "a1Host": 674286.906129,
+   "latencyMs": 28.900709003210068,
+   "fireHost": 674287.540759666
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/5494CA18-032E-42AB-939E-EE0EC5FEE712/result.json",
+   "runID": "5494CA18-032E-42AB-939E-EE0EC5FEE712",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "16F932C8-D92A-45C5-ABA4-DD011B5314D0",
+   "returnedHost": 674296.776513666,
+   "a1Host": 674296.805686916,
+   "latencyMs": 29.173249960877,
+   "fireHost": 674297.132807708
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/5494CA18-032E-42AB-939E-EE0EC5FEE712/result.json",
+   "runID": "5494CA18-032E-42AB-939E-EE0EC5FEE712",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "B40FB1DD-4882-4318-BA62-0258D277DEA8",
+   "returnedHost": 674296.778964791,
+   "a1Host": 674296.80831275,
+   "latencyMs": 29.347958974540234,
+   "fireHost": 674297.136098083
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/5494CA18-032E-42AB-939E-EE0EC5FEE712/result.json",
+   "runID": "5494CA18-032E-42AB-939E-EE0EC5FEE712",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "76D6A9A8-E1E8-4B66-B19B-8C37B1929F75",
+   "returnedHost": 674296.78137625,
+   "a1Host": 674296.810796083,
+   "latencyMs": 29.41983297932893,
+   "fireHost": 674297.129489708
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/E9A612CD-25C6-44E1-AFAA-8BDE3964F78C/result.json",
+   "runID": "E9A612CD-25C6-44E1-AFAA-8BDE3964F78C",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "16F932C8-D92A-45C5-ABA4-DD011B5314D0",
+   "returnedHost": 674290.476515916,
+   "a1Host": 674290.505826625,
+   "latencyMs": 29.310709098353982,
+   "fireHost": 674290.797632458
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/E9A612CD-25C6-44E1-AFAA-8BDE3964F78C/result.json",
+   "runID": "E9A612CD-25C6-44E1-AFAA-8BDE3964F78C",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "B40FB1DD-4882-4318-BA62-0258D277DEA8",
+   "returnedHost": 674290.478870375,
+   "a1Host": 674290.508453916,
+   "latencyMs": 29.58354097791016,
+   "fireHost": 674290.800148083
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/E9A612CD-25C6-44E1-AFAA-8BDE3964F78C/result.json",
+   "runID": "E9A612CD-25C6-44E1-AFAA-8BDE3964F78C",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "76D6A9A8-E1E8-4B66-B19B-8C37B1929F75",
+   "returnedHost": 674290.481317708,
+   "a1Host": 674290.510795916,
+   "latencyMs": 29.478207929059863,
+   "fireHost": 674290.794501708
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/F07BB249-92A6-47DB-8B24-72F108BB518C/result.json",
+   "runID": "F07BB249-92A6-47DB-8B24-72F108BB518C",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "76D6A9A8-E1E8-4B66-B19B-8C37B1929F75",
+   "returnedHost": 674293.602738541,
+   "a1Host": 674293.631170333,
+   "latencyMs": 28.431792045012116,
+   "fireHost": 674293.928455541
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/F07BB249-92A6-47DB-8B24-72F108BB518C/result.json",
+   "runID": "F07BB249-92A6-47DB-8B24-72F108BB518C",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "16F932C8-D92A-45C5-ABA4-DD011B5314D0",
+   "returnedHost": 674293.611497083,
+   "a1Host": 674293.640881375,
+   "latencyMs": 29.384291963651776,
+   "fireHost": 674293.93172225
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/LimitTurnover-v1/Collection-v1/Runs/F07BB249-92A6-47DB-8B24-72F108BB518C/result.json",
+   "runID": "F07BB249-92A6-47DB-8B24-72F108BB518C",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "B40FB1DD-4882-4318-BA62-0258D277DEA8",
+   "returnedHost": 674293.613785125,
+   "a1Host": 674293.643251125,
+   "latencyMs": 29.46600003633648,
+   "fireHost": 674293.934658666
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/PracticalGap-v1/Collection-v1/Runs/C125855B-CE8B-4BE0-8001-8096BD411B76/result.json",
+   "runID": "C125855B-CE8B-4BE0-8001-8096BD411B76",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "07A54E71-8AD7-4EBF-A097-67AE97BB2387",
+   "returnedHost": 673184.359145416,
+   "a1Host": 673184.386513625,
+   "latencyMs": 27.368209091946483,
+   "fireHost": 673184.708372166
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/PracticalGap-v1/Collection-v1/Runs/C125855B-CE8B-4BE0-8001-8096BD411B76/result.json",
+   "runID": "C125855B-CE8B-4BE0-8001-8096BD411B76",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "D2C46CE6-5482-4136-923B-9A32951D9815",
+   "returnedHost": 673184.36369375,
+   "a1Host": 673184.388966375,
+   "latencyMs": 25.272625032812357,
+   "fireHost": 673184.713844083
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/PracticalGap-v1/Collection-v1/Runs/C125855B-CE8B-4BE0-8001-8096BD411B76/result.json",
+   "runID": "C125855B-CE8B-4BE0-8001-8096BD411B76",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "DA404F1F-8658-49E3-A3CE-29F287EA8DA6",
+   "returnedHost": 673184.366261583,
+   "a1Host": 673184.391706916,
+   "latencyMs": 25.445332983508706,
+   "fireHost": 673184.71109675
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/PracticalGap-v1/Collection-v1/Runs/E427E8FE-7FAF-4B2E-B352-F33EE2FAAE37/result.json",
+   "runID": "E427E8FE-7FAF-4B2E-B352-F33EE2FAAE37",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "70E9A7EC-DE8B-4086-8CEC-57C950EDF263",
+   "returnedHost": 673201.83275675,
+   "a1Host": 673201.861272458,
+   "latencyMs": 28.51570793427527,
+   "fireHost": 673202.108671958
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/PracticalGap-v1/Collection-v1/Runs/E427E8FE-7FAF-4B2E-B352-F33EE2FAAE37/result.json",
+   "runID": "E427E8FE-7FAF-4B2E-B352-F33EE2FAAE37",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "852B1E8C-F08B-43D0-8A1A-A8589F8497A2",
+   "returnedHost": 673201.839877958,
+   "a1Host": 673201.864101291,
+   "latencyMs": 24.223333108238876,
+   "fireHost": 673202.10558975
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/PracticalGap-v1/Collection-v1/Runs/E427E8FE-7FAF-4B2E-B352-F33EE2FAAE37/result.json",
+   "runID": "E427E8FE-7FAF-4B2E-B352-F33EE2FAAE37",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "8B9B0184-138B-432E-B35B-39246CDACFBC",
+   "returnedHost": 673201.841884875,
+   "a1Host": 673201.866495875,
+   "latencyMs": 24.61099997162819,
+   "fireHost": 673202.112088625
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/PracticalGap-v1/Collection-v1/Runs/F1692707-B203-47EA-8817-F44C8C82C2F0/result.json",
+   "runID": "F1692707-B203-47EA-8817-F44C8C82C2F0",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "07A54E71-8AD7-4EBF-A097-67AE97BB2387",
+   "returnedHost": 673177.856182333,
+   "a1Host": 673177.876367916,
+   "latencyMs": 20.185583038255572,
+   "fireHost": 673178.170589291
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/PracticalGap-v1/Collection-v1/Runs/F1692707-B203-47EA-8817-F44C8C82C2F0/result.json",
+   "runID": "F1692707-B203-47EA-8817-F44C8C82C2F0",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "D2C46CE6-5482-4136-923B-9A32951D9815",
+   "returnedHost": 673177.858196541,
+   "a1Host": 673177.8789905,
+   "latencyMs": 20.79395903274417,
+   "fireHost": 673178.176610583
+  },
+  {
+   "file": "NormalWarmClockContinuityR19-v1/PracticalGap-v1/Collection-v1/Runs/F1692707-B203-47EA-8817-F44C8C82C2F0/result.json",
+   "runID": "F1692707-B203-47EA-8817-F44C8C82C2F0",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "DA404F1F-8658-49E3-A3CE-29F287EA8DA6",
+   "returnedHost": 673177.859224416,
+   "a1Host": 673177.88100075,
+   "latencyMs": 21.776334033347666,
+   "fireHost": 673178.173688208
+  },
+  {
+   "file": "NormalWarmClockObservationR14-v3/DeviceAcceptance/NormalCollection-v1/Runs/56AD7828-D626-4A9A-9640-5306614F64E0/result.json",
+   "runID": "56AD7828-D626-4A9A-9640-5306614F64E0",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "204F5EE0-8528-4506-9BDC-A2020734E0D5",
+   "returnedHost": 643923.614603875,
+   "a1Host": 643923.643096041,
+   "latencyMs": 28.49216607864946,
+   "fireHost": 643924.068208375
+  },
+  {
+   "file": "NormalWarmClockObservationR14-v3/DeviceAcceptance/NormalCollection-v1/Runs/56AD7828-D626-4A9A-9640-5306614F64E0/result.json",
+   "runID": "56AD7828-D626-4A9A-9640-5306614F64E0",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "B9B73FBC-28AB-46F0-8F43-BF5835986F97",
+   "returnedHost": 643923.617897333,
+   "a1Host": 643923.645623875,
+   "latencyMs": 27.72654197178781,
+   "fireHost": 643924.073230041
+  },
+  {
+   "file": "NormalWarmClockObservationR14-v3/DeviceAcceptance/NormalCollection-v1/Runs/56AD7828-D626-4A9A-9640-5306614F64E0/result.json",
+   "runID": "56AD7828-D626-4A9A-9640-5306614F64E0",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "D12A0848-8D03-49AB-873A-56064C518A93",
+   "returnedHost": 643923.619634833,
+   "a1Host": 643923.64771225,
+   "latencyMs": 28.07741705328226,
+   "fireHost": 643924.0709625
+  },
+  {
+   "file": "NormalWarmMaintenanceBoundaryR17-v3/DeviceAcceptance/NormalCollection-v1/Runs/DDE45BA5-CE4F-4D95-84CA-BEB80DC5B991/result.json",
+   "runID": "DDE45BA5-CE4F-4D95-84CA-BEB80DC5B991",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "F08975C9-8386-4940-BDB6-1BAB925BAE90",
+   "returnedHost": 661452.257260708,
+   "a1Host": 661452.286585916,
+   "latencyMs": 29.325207928195596,
+   "fireHost": 661452.789783416
+  },
+  {
+   "file": "NormalWarmMaintenanceBoundaryR17-v3/DeviceAcceptance/NormalCollection-v1/Runs/DDE45BA5-CE4F-4D95-84CA-BEB80DC5B991/result.json",
+   "runID": "DDE45BA5-CE4F-4D95-84CA-BEB80DC5B991",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "2AFCEF3E-B93B-4727-8C9E-268EDDEB3259",
+   "returnedHost": 661452.26753675,
+   "a1Host": 661452.29667075,
+   "latencyMs": 29.134000069461763,
+   "fireHost": 661452.788138916
+  },
+  {
+   "file": "NormalWarmMaintenanceBoundaryR17-v3/DeviceAcceptance/NormalCollection-v1/Runs/DDE45BA5-CE4F-4D95-84CA-BEB80DC5B991/result.json",
+   "runID": "DDE45BA5-CE4F-4D95-84CA-BEB80DC5B991",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "19BD5B54-5806-4745-AE94-CF3747728B8E",
+   "returnedHost": 661452.270416416,
+   "a1Host": 661452.299253125,
+   "latencyMs": 28.83670898154378,
+   "fireHost": 661452.786485166
+  },
+  {
+   "file": "NormalWarmMaintenanceR15-v1/DeviceAcceptance/NormalCollection-v1/Runs/A275708F-65A9-4020-9D3E-85DC2E004EEF/result.json",
+   "runID": "A275708F-65A9-4020-9D3E-85DC2E004EEF",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "4B39BE98-4BCB-4ACE-875D-19833B8CA971",
+   "returnedHost": 649293.066579125,
+   "a1Host": 649293.095831541,
+   "latencyMs": 29.252415988594294,
+   "fireHost": 649293.395454916
+  },
+  {
+   "file": "NormalWarmMaintenanceR15-v1/DeviceAcceptance/NormalCollection-v1/Runs/A275708F-65A9-4020-9D3E-85DC2E004EEF/result.json",
+   "runID": "A275708F-65A9-4020-9D3E-85DC2E004EEF",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "17759D7E-02F8-4AEF-85BF-E48B5FEB299E",
+   "returnedHost": 649293.068584291,
+   "a1Host": 649293.097725208,
+   "latencyMs": 29.140917002223432,
+   "fireHost": 649293.394000041
+  },
+  {
+   "file": "NormalWarmMaintenanceR15-v1/DeviceAcceptance/NormalCollection-v1/Runs/A275708F-65A9-4020-9D3E-85DC2E004EEF/result.json",
+   "runID": "A275708F-65A9-4020-9D3E-85DC2E004EEF",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "49AC2E42-1BF2-4557-B18A-D152AF4D3362",
+   "returnedHost": 649293.070790833,
+   "a1Host": 649293.100357625,
+   "latencyMs": 29.566792072728276,
+   "fireHost": 649293.397005041
+  },
+  {
+   "file": "NormalWarmNextAdmissionObservationR18-v1/DeviceAcceptance/NormalCollection-v1/Runs/3F5F6052-71F5-4FA4-AF37-D180A4E22D75/result.json",
+   "runID": "3F5F6052-71F5-4FA4-AF37-D180A4E22D75",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "34E6CE05-DB21-4426-9EDA-3DAA2DE13CD6",
+   "returnedHost": 667127.562364,
+   "a1Host": 667127.585831166,
+   "latencyMs": 23.467166000045836,
+   "fireHost": 667127.84561925
+  },
+  {
+   "file": "NormalWarmNextAdmissionObservationR18-v1/DeviceAcceptance/NormalCollection-v1/Runs/3F5F6052-71F5-4FA4-AF37-D180A4E22D75/result.json",
+   "runID": "3F5F6052-71F5-4FA4-AF37-D180A4E22D75",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "F656E34D-E67C-44C3-9A6D-0614AFB95B79",
+   "returnedHost": 667127.563369083,
+   "a1Host": 667127.587956791,
+   "latencyMs": 24.587708059698343,
+   "fireHost": 667127.848349375
+  },
+  {
+   "file": "NormalWarmNextAdmissionObservationR18-v1/DeviceAcceptance/NormalCollection-v1/Runs/3F5F6052-71F5-4FA4-AF37-D180A4E22D75/result.json",
+   "runID": "3F5F6052-71F5-4FA4-AF37-D180A4E22D75",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "C4F7FB1F-F260-4947-8F45-1459475A7B5B",
+   "returnedHost": 667127.566728625,
+   "a1Host": 667127.59127275,
+   "latencyMs": 24.544125073589385,
+   "fireHost": 667127.842543125
+  },
+  {
+   "file": "NormalWarmSavedR13-v2/DeviceAcceptance/NormalCollection-v1/Runs/DC89A4C9-A236-416A-968E-17D0784794DE/result.json",
+   "runID": "DC89A4C9-A236-416A-968E-17D0784794DE",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "49A58CA4-A5EA-4E5E-BA64-C092217659D6",
+   "returnedHost": 638397.61988375,
+   "a1Host": 638397.649503708,
+   "latencyMs": 29.619958018884063,
+   "fireHost": 638397.95526225
+  },
+  {
+   "file": "NormalWarmSavedR13-v2/DeviceAcceptance/NormalCollection-v1/Runs/DC89A4C9-A236-416A-968E-17D0784794DE/result.json",
+   "runID": "DC89A4C9-A236-416A-968E-17D0784794DE",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "F5D2D9ED-A2BC-40F4-97DE-6EF59D0C2E6A",
+   "returnedHost": 638397.62295975,
+   "a1Host": 638397.652029708,
+   "latencyMs": 29.069958021864295,
+   "fireHost": 638397.950874791
+  },
+  {
+   "file": "NormalWarmSavedR13-v2/DeviceAcceptance/NormalCollection-v1/Runs/DC89A4C9-A236-416A-968E-17D0784794DE/result.json",
+   "runID": "DC89A4C9-A236-416A-968E-17D0784794DE",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "A23953A3-AE0B-49C9-ACE2-80EDBC2234B2",
+   "returnedHost": 638397.624879916,
+   "a1Host": 638397.65461325,
+   "latencyMs": 29.733334085904062,
+   "fireHost": 638397.953004416
+  },
+  {
+   "file": "R20ObservationV2-v1/Trial9-v1/Collection-v1/Runs/7B3C849D-A5DD-4214-9973-937257A72602/result.json",
+   "runID": "7B3C849D-A5DD-4214-9973-937257A72602",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "E39E6B36-E9D2-45C1-9CE9-C7FA199402C9",
+   "returnedHost": 1473.513332958,
+   "a1Host": 1473.542770875,
+   "latencyMs": 29.43791699999565,
+   "fireHost": 1474.015419958
+  },
+  {
+   "file": "R20ObservationV2-v1/Trial9-v1/Collection-v1/Runs/7B3C849D-A5DD-4214-9973-937257A72602/result.json",
+   "runID": "7B3C849D-A5DD-4214-9973-937257A72602",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "CA214A3C-FDA6-4AC3-972C-56B382933A31",
+   "returnedHost": 1473.516469666,
+   "a1Host": 1473.545651666,
+   "latencyMs": 29.181999999991604,
+   "fireHost": 1474.018108333
+  },
+  {
+   "file": "R20ObservationV2-v1/Trial9-v1/Collection-v1/Runs/7B3C849D-A5DD-4214-9973-937257A72602/result.json",
+   "runID": "7B3C849D-A5DD-4214-9973-937257A72602",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "2C7D1606-5627-4FCB-9963-A7DF392A0A20",
+   "returnedHost": 1473.519538583,
+   "a1Host": 1473.548119875,
+   "latencyMs": 28.58129200012627,
+   "fireHost": 1474.0211435
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v1/Collection-v1/Runs/13D3DF58-74C3-4F70-9C7E-9A4557094D5C/result.json",
+   "runID": "13D3DF58-74C3-4F70-9C7E-9A4557094D5C",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "DC409C9C-370B-49E2-BCCE-F8497CE8A5CF",
+   "returnedHost": 372.851646,
+   "a1Host": 372.880316333,
+   "latencyMs": 28.670332999979564,
+   "fireHost": 373.18815075
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v1/Collection-v1/Runs/13D3DF58-74C3-4F70-9C7E-9A4557094D5C/result.json",
+   "runID": "13D3DF58-74C3-4F70-9C7E-9A4557094D5C",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "81B9F9D2-4E59-4513-B9B9-498EAB76326A",
+   "returnedHost": 372.860570041,
+   "a1Host": 372.889803625,
+   "latencyMs": 29.233583999996426,
+   "fireHost": 373.18545375
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v1/Collection-v1/Runs/13D3DF58-74C3-4F70-9C7E-9A4557094D5C/result.json",
+   "runID": "13D3DF58-74C3-4F70-9C7E-9A4557094D5C",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "162C5F47-1B1D-4726-9842-BFFCB2A842EE",
+   "returnedHost": 372.862893916,
+   "a1Host": 372.892282416,
+   "latencyMs": 29.388499999981832,
+   "fireHost": 373.190875416
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v1/Collection-v1/Runs/8A052515-DA94-4E60-9E09-9B35E10DFBA5/result.json",
+   "runID": "8A052515-DA94-4E60-9E09-9B35E10DFBA5",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "81B9F9D2-4E59-4513-B9B9-498EAB76326A",
+   "returnedHost": 376.462204166,
+   "a1Host": 376.490293833,
+   "latencyMs": 28.08966700001747,
+   "fireHost": 377.146702125
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v1/Collection-v1/Runs/8A052515-DA94-4E60-9E09-9B35E10DFBA5/result.json",
+   "runID": "8A052515-DA94-4E60-9E09-9B35E10DFBA5",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "162C5F47-1B1D-4726-9842-BFFCB2A842EE",
+   "returnedHost": 376.466236166,
+   "a1Host": 376.492759583,
+   "latencyMs": 26.523417000021254,
+   "fireHost": 377.152520208
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v1/Collection-v1/Runs/8A052515-DA94-4E60-9E09-9B35E10DFBA5/result.json",
+   "runID": "8A052515-DA94-4E60-9E09-9B35E10DFBA5",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "DC409C9C-370B-49E2-BCCE-F8497CE8A5CF",
+   "returnedHost": 376.46986,
+   "a1Host": 376.509847916,
+   "latencyMs": 39.9879160000296,
+   "fireHost": 377.149557083
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v1/Collection-v1/Runs/C3B3E818-513C-4A84-A1FD-81A5606B7E7C/result.json",
+   "runID": "C3B3E818-513C-4A84-A1FD-81A5606B7E7C",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "81B9F9D2-4E59-4513-B9B9-498EAB76326A",
+   "returnedHost": 380.120616958,
+   "a1Host": 380.149855125,
+   "latencyMs": 29.238166999959958,
+   "fireHost": 380.446687375
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v1/Collection-v1/Runs/C3B3E818-513C-4A84-A1FD-81A5606B7E7C/result.json",
+   "runID": "C3B3E818-513C-4A84-A1FD-81A5606B7E7C",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "162C5F47-1B1D-4726-9842-BFFCB2A842EE",
+   "returnedHost": 380.125425958,
+   "a1Host": 380.152835791,
+   "latencyMs": 27.40983299997879,
+   "fireHost": 380.452284958
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v1/Collection-v1/Runs/C3B3E818-513C-4A84-A1FD-81A5606B7E7C/result.json",
+   "runID": "C3B3E818-513C-4A84-A1FD-81A5606B7E7C",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "DC409C9C-370B-49E2-BCCE-F8497CE8A5CF",
+   "returnedHost": 380.129342583,
+   "a1Host": 380.15531625,
+   "latencyMs": 25.973667000016576,
+   "fireHost": 380.44974725
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/0A6BFA28-6ACD-4CB8-8B37-B10F1D75CCA4/result.json",
+   "runID": "0A6BFA28-6ACD-4CB8-8B37-B10F1D75CCA4",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "984FF5C7-6AD5-4A3C-A756-AE3301254C28",
+   "returnedHost": 1884.25302325,
+   "a1Host": 1884.282124708,
+   "latencyMs": 29.101458000013736,
+   "fireHost": 1884.546369208
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/0A6BFA28-6ACD-4CB8-8B37-B10F1D75CCA4/result.json",
+   "runID": "0A6BFA28-6ACD-4CB8-8B37-B10F1D75CCA4",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "20C2B56D-154A-4FF6-A522-C886F653CC38",
+   "returnedHost": 1884.255422291,
+   "a1Host": 1884.284535083,
+   "latencyMs": 29.11279199997807,
+   "fireHost": 1884.54951075
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/0A6BFA28-6ACD-4CB8-8B37-B10F1D75CCA4/result.json",
+   "runID": "0A6BFA28-6ACD-4CB8-8B37-B10F1D75CCA4",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "F9E7FAEB-B77F-4751-B931-76C151D7772D",
+   "returnedHost": 1884.25772175,
+   "a1Host": 1884.287023208,
+   "latencyMs": 29.30145799996353,
+   "fireHost": 1884.552322791
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/101EEC06-652A-4BF8-92AB-D97E5E762DF5/result.json",
+   "runID": "101EEC06-652A-4BF8-92AB-D97E5E762DF5",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "20C2B56D-154A-4FF6-A522-C886F653CC38",
+   "returnedHost": 1880.910597,
+   "a1Host": 1880.939546791,
+   "latencyMs": 28.949791000059122,
+   "fireHost": 1881.249642875
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/101EEC06-652A-4BF8-92AB-D97E5E762DF5/result.json",
+   "runID": "101EEC06-652A-4BF8-92AB-D97E5E762DF5",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "F9E7FAEB-B77F-4751-B931-76C151D7772D",
+   "returnedHost": 1880.912921083,
+   "a1Host": 1880.941962,
+   "latencyMs": 29.04091700020217,
+   "fireHost": 1881.25222075
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/101EEC06-652A-4BF8-92AB-D97E5E762DF5/result.json",
+   "runID": "101EEC06-652A-4BF8-92AB-D97E5E762DF5",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "984FF5C7-6AD5-4A3C-A756-AE3301254C28",
+   "returnedHost": 1880.924109833,
+   "a1Host": 1880.952588291,
+   "latencyMs": 28.478457999881357,
+   "fireHost": 1881.246792541
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/23BA1633-903A-4482-8EE3-3DBAC001F327/result.json",
+   "runID": "23BA1633-903A-4482-8EE3-3DBAC001F327",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "984FF5C7-6AD5-4A3C-A756-AE3301254C28",
+   "returnedHost": 1873.468590875,
+   "a1Host": 1873.497048416,
+   "latencyMs": 28.4575410000798,
+   "fireHost": 1873.977671083
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/23BA1633-903A-4482-8EE3-3DBAC001F327/result.json",
+   "runID": "23BA1633-903A-4482-8EE3-3DBAC001F327",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "20C2B56D-154A-4FF6-A522-C886F653CC38",
+   "returnedHost": 1873.471236166,
+   "a1Host": 1873.49948525,
+   "latencyMs": 28.24908399998094,
+   "fireHost": 1873.98068725
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/23BA1633-903A-4482-8EE3-3DBAC001F327/result.json",
+   "runID": "23BA1633-903A-4482-8EE3-3DBAC001F327",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "F9E7FAEB-B77F-4751-B931-76C151D7772D",
+   "returnedHost": 1873.473871958,
+   "a1Host": 1873.502688708,
+   "latencyMs": 28.816750000032698,
+   "fireHost": 1873.983185166
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/4FD102B5-BCE3-495E-BBB8-60ACDB76F252/result.json",
+   "runID": "4FD102B5-BCE3-495E-BBB8-60ACDB76F252",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "1163E73F-0FA0-4B9A-8E8A-F9254DBDA426",
+   "returnedHost": 1890.927565333,
+   "a1Host": 1890.957068916,
+   "latencyMs": 29.503582999950595,
+   "fireHost": 1891.214485625
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/4FD102B5-BCE3-495E-BBB8-60ACDB76F252/result.json",
+   "runID": "4FD102B5-BCE3-495E-BBB8-60ACDB76F252",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "758DA4A5-FF3B-4337-9004-AC82C429A0F6",
+   "returnedHost": 1890.931055583,
+   "a1Host": 1890.960252875,
+   "latencyMs": 29.19729199993526,
+   "fireHost": 1891.217303916
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/4FD102B5-BCE3-495E-BBB8-60ACDB76F252/result.json",
+   "runID": "4FD102B5-BCE3-495E-BBB8-60ACDB76F252",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "A2990FF9-BFD4-4440-9E9A-C4CE0A93C025",
+   "returnedHost": 1890.933891041,
+   "a1Host": 1890.962559458,
+   "latencyMs": 28.668417000062618,
+   "fireHost": 1891.219792333
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/52BA488E-4304-4ADB-96DD-2974F888FC14/result.json",
+   "runID": "52BA488E-4304-4ADB-96DD-2974F888FC14",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "758DA4A5-FF3B-4337-9004-AC82C429A0F6",
+   "returnedHost": 1894.396604041,
+   "a1Host": 1894.424482666,
+   "latencyMs": 27.878624999857493,
+   "fireHost": 1894.7153075
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/52BA488E-4304-4ADB-96DD-2974F888FC14/result.json",
+   "runID": "52BA488E-4304-4ADB-96DD-2974F888FC14",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "A2990FF9-BFD4-4440-9E9A-C4CE0A93C025",
+   "returnedHost": 1894.400078583,
+   "a1Host": 1894.42710725,
+   "latencyMs": 27.028666999967754,
+   "fireHost": 1894.717944458
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/52BA488E-4304-4ADB-96DD-2974F888FC14/result.json",
+   "runID": "52BA488E-4304-4ADB-96DD-2974F888FC14",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "1163E73F-0FA0-4B9A-8E8A-F9254DBDA426",
+   "returnedHost": 1894.407908416,
+   "a1Host": 1894.437048583,
+   "latencyMs": 29.140166999923167,
+   "fireHost": 1894.712372541
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/8F24617F-87BD-4BF1-84CB-7B982F25F0C6/result.json",
+   "runID": "8F24617F-87BD-4BF1-84CB-7B982F25F0C6",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "984FF5C7-6AD5-4A3C-A756-AE3301254C28",
+   "returnedHost": 1877.142888041,
+   "a1Host": 1877.172107541,
+   "latencyMs": 29.21949999995377,
+   "fireHost": 1877.946133291
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/8F24617F-87BD-4BF1-84CB-7B982F25F0C6/result.json",
+   "runID": "8F24617F-87BD-4BF1-84CB-7B982F25F0C6",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "20C2B56D-154A-4FF6-A522-C886F653CC38",
+   "returnedHost": 1877.146348166,
+   "a1Host": 1877.174993333,
+   "latencyMs": 28.645166999922367,
+   "fireHost": 1877.949330875
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/8F24617F-87BD-4BF1-84CB-7B982F25F0C6/result.json",
+   "runID": "8F24617F-87BD-4BF1-84CB-7B982F25F0C6",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "F9E7FAEB-B77F-4751-B931-76C151D7772D",
+   "returnedHost": 1877.150281,
+   "a1Host": 1877.177621291,
+   "latencyMs": 27.34029099997315,
+   "fireHost": 1877.952091291
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/B38EC4CB-163B-4DF9-81C9-B1DCE04FEB24/result.json",
+   "runID": "B38EC4CB-163B-4DF9-81C9-B1DCE04FEB24",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "984FF5C7-6AD5-4A3C-A756-AE3301254C28",
+   "returnedHost": 1865.970463541,
+   "a1Host": 1865.997565291,
+   "latencyMs": 27.10174999992887,
+   "fireHost": 1866.311774666
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/B38EC4CB-163B-4DF9-81C9-B1DCE04FEB24/result.json",
+   "runID": "B38EC4CB-163B-4DF9-81C9-B1DCE04FEB24",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "20C2B56D-154A-4FF6-A522-C886F653CC38",
+   "returnedHost": 1865.971424125,
+   "a1Host": 1865.999513875,
+   "latencyMs": 28.08974999993552,
+   "fireHost": 1866.31489225
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/B38EC4CB-163B-4DF9-81C9-B1DCE04FEB24/result.json",
+   "runID": "B38EC4CB-163B-4DF9-81C9-B1DCE04FEB24",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "F9E7FAEB-B77F-4751-B931-76C151D7772D",
+   "returnedHost": 1865.974441333,
+   "a1Host": 1866.002547958,
+   "latencyMs": 28.10662499996397,
+   "fireHost": 1866.317588333
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/B947F753-CA07-4BDC-A712-AB8D1DEB1DF1/result.json",
+   "runID": "B947F753-CA07-4BDC-A712-AB8D1DEB1DF1",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "984FF5C7-6AD5-4A3C-A756-AE3301254C28",
+   "returnedHost": 1869.957779625,
+   "a1Host": 1869.986976375,
+   "latencyMs": 29.196749999982785,
+   "fireHost": 1870.279839541
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/B947F753-CA07-4BDC-A712-AB8D1DEB1DF1/result.json",
+   "runID": "B947F753-CA07-4BDC-A712-AB8D1DEB1DF1",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "20C2B56D-154A-4FF6-A522-C886F653CC38",
+   "returnedHost": 1869.960142375,
+   "a1Host": 1869.989413416,
+   "latencyMs": 29.271040999901743,
+   "fireHost": 1870.283171958
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9-v2/Collection-v1/Runs/B947F753-CA07-4BDC-A712-AB8D1DEB1DF1/result.json",
+   "runID": "B947F753-CA07-4BDC-A712-AB8D1DEB1DF1",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "F9E7FAEB-B77F-4751-B931-76C151D7772D",
+   "returnedHost": 1869.965375833,
+   "a1Host": 1869.992470666,
+   "latencyMs": 27.094832999864593,
+   "fireHost": 1870.286238916
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9Isolated-v1/UI-v2/Row-01-control-a2/Runs/1EE1EA83-4D4A-4401-95C4-7551EE672993/result.json",
+   "runID": "1EE1EA83-4D4A-4401-95C4-7551EE672993",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "DC3BDB89-A418-4CE7-A893-B3C2C4EEA769",
+   "returnedHost": 4010.46938275,
+   "a1Host": 4010.499424541,
+   "latencyMs": 30.041790999803197,
+   "fireHost": 4010.889393875
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9Isolated-v1/UI-v2/Row-01-control-a2/Runs/1EE1EA83-4D4A-4401-95C4-7551EE672993/result.json",
+   "runID": "1EE1EA83-4D4A-4401-95C4-7551EE672993",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "F6329859-B6FA-4F24-AD82-5D4F40814FCC",
+   "returnedHost": 4010.471325166,
+   "a1Host": 4010.501608208,
+   "latencyMs": 30.283042000064597,
+   "fireHost": 4010.895609166
+  },
+  {
+   "file": "R21DelayedDelivery-v1/Trial9Isolated-v1/UI-v2/Row-01-control-a2/Runs/1EE1EA83-4D4A-4401-95C4-7551EE672993/result.json",
+   "runID": "1EE1EA83-4D4A-4401-95C4-7551EE672993",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "3B207CB9-660C-4B66-9E17-0D26D5517A6F",
+   "returnedHost": 4010.481714666,
+   "a1Host": 4010.510749833,
+   "latencyMs": 29.03516700007458,
+   "fireHost": 4010.892794166
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-01-control-a2/Runs/B6825E0D-CF73-498C-8FC0-ECE8708ABF03/result.json",
+   "runID": "B6825E0D-CF73-498C-8FC0-ECE8708ABF03",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "DC758842-EA0A-4983-89D7-AAD532B06E8A",
+   "returnedHost": 8408.897102625,
+   "a1Host": 8408.924616833,
+   "latencyMs": 27.514207999047358,
+   "fireHost": 8409.283734333
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-01-control-a2/Runs/B6825E0D-CF73-498C-8FC0-ECE8708ABF03/result.json",
+   "runID": "B6825E0D-CF73-498C-8FC0-ECE8708ABF03",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "E3CD9DE0-B934-4AE5-BBE7-34E290B4AF6C",
+   "returnedHost": 8408.900833833,
+   "a1Host": 8408.927098333,
+   "latencyMs": 26.264500000252156,
+   "fireHost": 8409.286488125
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-01-control-a2/Runs/B6825E0D-CF73-498C-8FC0-ECE8708ABF03/result.json",
+   "runID": "B6825E0D-CF73-498C-8FC0-ECE8708ABF03",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "5CB62160-9D2B-4A1F-AF1F-E165520ACF1C",
+   "returnedHost": 8408.904495333,
+   "a1Host": 8408.92981075,
+   "latencyMs": 25.315417000456364,
+   "fireHost": 8409.28912775
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-02-iso-800/Runs/D01D616E-501C-43C5-8FE5-12740C922B15/result.json",
+   "runID": "D01D616E-501C-43C5-8FE5-12740C922B15",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "1D132271-1C55-4DDA-AE98-61B8499C0317",
+   "returnedHost": 8430.08727725,
+   "a1Host": 8430.13189925,
+   "latencyMs": 44.6219999994355,
+   "fireHost": 8430.490003875
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-02-iso-800/Runs/D01D616E-501C-43C5-8FE5-12740C922B15/result.json",
+   "runID": "D01D616E-501C-43C5-8FE5-12740C922B15",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "0484FC30-40B3-4FAC-AF0C-3441E8560042",
+   "returnedHost": 8430.089944791,
+   "a1Host": 8430.119268916,
+   "latencyMs": 29.324125000130152,
+   "fireHost": 8430.486884708
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-02-iso-800/Runs/D01D616E-501C-43C5-8FE5-12740C922B15/result.json",
+   "runID": "D01D616E-501C-43C5-8FE5-12740C922B15",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "A429C5F4-B496-4EF0-8FD0-9F58369B844F",
+   "returnedHost": 8430.09229625,
+   "a1Host": 8430.121704875,
+   "latencyMs": 29.408624999632593,
+   "fireHost": 8430.492781666
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-03-iso400-shutter60/Runs/7BF8EFB1-A2C7-4957-924B-405DAC5ACE17/result.json",
+   "runID": "7BF8EFB1-A2C7-4957-924B-405DAC5ACE17",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "032CF592-D4E6-4EFA-B486-2FFF8E4B8666",
+   "returnedHost": 8468.7315035,
+   "a1Host": 8468.759975,
+   "latencyMs": 28.471500001614913,
+   "fireHost": 8469.130603833
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-03-iso400-shutter60/Runs/7BF8EFB1-A2C7-4957-924B-405DAC5ACE17/result.json",
+   "runID": "7BF8EFB1-A2C7-4957-924B-405DAC5ACE17",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "C4BAA601-3176-4277-9995-E22C8986C19D",
+   "returnedHost": 8468.734304541,
+   "a1Host": 8468.762045041,
+   "latencyMs": 27.740499999708845,
+   "fireHost": 8469.127818875
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-03-iso400-shutter60/Runs/7BF8EFB1-A2C7-4957-924B-405DAC5ACE17/result.json",
+   "runID": "7BF8EFB1-A2C7-4957-924B-405DAC5ACE17",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "834A1EDB-1294-46C0-98FC-DEBCCE36CBD3",
+   "returnedHost": 8468.736039083,
+   "a1Host": 8468.764447416,
+   "latencyMs": 28.408333000697894,
+   "fireHost": 8469.124885708
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-04-shutter-250/Runs/B64FEE20-1A7E-4C6F-B004-3F0A1FE02750/result.json",
+   "runID": "B64FEE20-1A7E-4C6F-B004-3F0A1FE02750",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "AA65E2CF-65EE-44BA-A4FE-55D9CC77CBCD",
+   "returnedHost": 8491.161154958,
+   "a1Host": 8491.190128125,
+   "latencyMs": 28.97316700000374,
+   "fireHost": 8491.501602083
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-04-shutter-250/Runs/B64FEE20-1A7E-4C6F-B004-3F0A1FE02750/result.json",
+   "runID": "B64FEE20-1A7E-4C6F-B004-3F0A1FE02750",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "6D5BFE88-A01C-40BF-8047-9DB4B644A4C4",
+   "returnedHost": 8491.170160458,
+   "a1Host": 8491.199569333,
+   "latencyMs": 29.408875001536217,
+   "fireHost": 8491.496364833
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-04-shutter-250/Runs/B64FEE20-1A7E-4C6F-B004-3F0A1FE02750/result.json",
+   "runID": "B64FEE20-1A7E-4C6F-B004-3F0A1FE02750",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "E8BCB505-BD92-4204-8F2F-FC9B3D94FD6D",
+   "returnedHost": 8491.172691791,
+   "a1Host": 8491.202178291,
+   "latencyMs": 29.48649999962072,
+   "fireHost": 8491.499426916
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-05-mode-aperture-priority/Runs/909143FB-8810-4415-94F1-D9FB6029ECC3/result.json",
+   "runID": "909143FB-8810-4415-94F1-D9FB6029ECC3",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "A4DF24D7-8F92-498B-A982-244424D2D897",
+   "returnedHost": 8510.792465708,
+   "a1Host": 8510.820146208,
+   "latencyMs": 27.680499999405583,
+   "fireHost": 8511.140081416
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-05-mode-aperture-priority/Runs/909143FB-8810-4415-94F1-D9FB6029ECC3/result.json",
+   "runID": "909143FB-8810-4415-94F1-D9FB6029ECC3",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "1B6B2A55-2916-473B-9FA0-C6A4B8DB9BB8",
+   "returnedHost": 8510.796208416,
+   "a1Host": 8510.822787375,
+   "latencyMs": 26.57895899938012,
+   "fireHost": 8511.134625916
+  },
+  {
+   "file": "R22UsabilityGuards-v1/Trial9Isolated-v1/UI-v1/Row-05-mode-aperture-priority/Runs/909143FB-8810-4415-94F1-D9FB6029ECC3/result.json",
+   "runID": "909143FB-8810-4415-94F1-D9FB6029ECC3",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "39CC6C4F-2F06-4A14-A3EA-76EBD2C81F66",
+   "returnedHost": 8510.798112208,
+   "a1Host": 8510.825507041,
+   "latencyMs": 27.394832999561913,
+   "fireHost": 8511.137414958
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v1/Row-01-control-a2/Runs/55B02F07-F962-42D8-BCAB-E83CF7B83957/result.json",
+   "runID": "55B02F07-F962-42D8-BCAB-E83CF7B83957",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "719968B0-247A-4B29-B56F-05ACBB167579",
+   "returnedHost": 10012.611375458,
+   "a1Host": 10012.639703208,
+   "latencyMs": 28.327750000244123,
+   "fireHost": 10012.952682666
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v1/Row-01-control-a2/Runs/55B02F07-F962-42D8-BCAB-E83CF7B83957/result.json",
+   "runID": "55B02F07-F962-42D8-BCAB-E83CF7B83957",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "71691FF6-4B16-474A-8EF4-1C7EED7F2B65",
+   "returnedHost": 10012.613894166,
+   "a1Host": 10012.641890958,
+   "latencyMs": 27.99679200143146,
+   "fireHost": 10012.958010083
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v1/Row-01-control-a2/Runs/55B02F07-F962-42D8-BCAB-E83CF7B83957/result.json",
+   "runID": "55B02F07-F962-42D8-BCAB-E83CF7B83957",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "87265524-E4F4-495C-AD80-CC7DBBC46635",
+   "returnedHost": 10012.615543416,
+   "a1Host": 10012.644241666,
+   "latencyMs": 28.69825000016135,
+   "fireHost": 10012.955450458
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-01-control-a2/Runs/5F0FE6E6-B826-4822-9D68-82C625C8869F/result.json",
+   "runID": "5F0FE6E6-B826-4822-9D68-82C625C8869F",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "20425BAC-1436-470D-BED1-81D7661224CB",
+   "returnedHost": 10060.629124583,
+   "a1Host": 10060.657571875,
+   "latencyMs": 28.447291999327717,
+   "fireHost": 10060.961010041
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-01-control-a2/Runs/5F0FE6E6-B826-4822-9D68-82C625C8869F/result.json",
+   "runID": "5F0FE6E6-B826-4822-9D68-82C625C8869F",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "F6B4739D-4D9B-4EBD-94C3-ECD1E72D3862",
+   "returnedHost": 10060.63205,
+   "a1Host": 10060.659458458,
+   "latencyMs": 27.40845799962699,
+   "fireHost": 10060.957908541
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-01-control-a2/Runs/5F0FE6E6-B826-4822-9D68-82C625C8869F/result.json",
+   "runID": "5F0FE6E6-B826-4822-9D68-82C625C8869F",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "92CD1162-B775-46C8-A707-B67A769825EA",
+   "returnedHost": 10060.633419,
+   "a1Host": 10060.662076458,
+   "latencyMs": 28.657458000452607,
+   "fireHost": 10060.954484166
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-02-iso-800/Runs/22383E7B-A370-4D3C-8EE3-4CAD68AD437D/result.json",
+   "runID": "22383E7B-A370-4D3C-8EE3-4CAD68AD437D",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "F5953951-72BB-4652-95EA-F411E94DEE03",
+   "returnedHost": 10084.343110458,
+   "a1Host": 10084.372167,
+   "latencyMs": 29.056542000034824,
+   "fireHost": 10084.891423208
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-02-iso-800/Runs/22383E7B-A370-4D3C-8EE3-4CAD68AD437D/result.json",
+   "runID": "22383E7B-A370-4D3C-8EE3-4CAD68AD437D",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "8E4CB094-7FD6-4F6E-845C-E63BB4A8F4F2",
+   "returnedHost": 10084.345646375,
+   "a1Host": 10084.374601291,
+   "latencyMs": 28.95491599883826,
+   "fireHost": 10084.894041958
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-02-iso-800/Runs/22383E7B-A370-4D3C-8EE3-4CAD68AD437D/result.json",
+   "runID": "22383E7B-A370-4D3C-8EE3-4CAD68AD437D",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "98049DB7-0997-4B4E-AD6E-AEBB5BA38913",
+   "returnedHost": 10084.357336,
+   "a1Host": 10084.385081791,
+   "latencyMs": 27.745791001507314,
+   "fireHost": 10084.888607291
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-03-iso400-shutter60/Runs/91D8016B-7844-4D97-8670-9BAFDAB90FF2/result.json",
+   "runID": "91D8016B-7844-4D97-8670-9BAFDAB90FF2",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "0A50CCCC-CA23-480C-8DDB-AB25C70F3568",
+   "returnedHost": 10108.26858625,
+   "a1Host": 10108.297731958,
+   "latencyMs": 29.145708000214654,
+   "fireHost": 10108.62697275
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-03-iso400-shutter60/Runs/91D8016B-7844-4D97-8670-9BAFDAB90FF2/result.json",
+   "runID": "91D8016B-7844-4D97-8670-9BAFDAB90FF2",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "A740B810-95FE-4821-8BC1-08CE6E210015",
+   "returnedHost": 10108.270487583,
+   "a1Host": 10108.299678833,
+   "latencyMs": 29.191249999712454,
+   "fireHost": 10108.6250285
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-03-iso400-shutter60/Runs/91D8016B-7844-4D97-8670-9BAFDAB90FF2/result.json",
+   "runID": "91D8016B-7844-4D97-8670-9BAFDAB90FF2",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "B54F1D8A-EBE4-4362-AAC8-04443A9CF237",
+   "returnedHost": 10108.27341425,
+   "a1Host": 10108.302860833,
+   "latencyMs": 29.446583001117688,
+   "fireHost": 10108.623077875
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-04-shutter-250/Runs/880FD3A9-B184-4D50-A58E-02630AAB9A47/result.json",
+   "runID": "880FD3A9-B184-4D50-A58E-02630AAB9A47",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "537CFB4E-7C46-4766-8BD6-616C4F893F19",
+   "returnedHost": 10129.961329541,
+   "a1Host": 10129.990318458,
+   "latencyMs": 28.98891699987871,
+   "fireHost": 10130.292974208
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-04-shutter-250/Runs/880FD3A9-B184-4D50-A58E-02630AAB9A47/result.json",
+   "runID": "880FD3A9-B184-4D50-A58E-02630AAB9A47",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "8038B747-3424-4127-8CAE-1729A1F7308E",
+   "returnedHost": 10129.964605291,
+   "a1Host": 10129.992837666,
+   "latencyMs": 28.23237499978859,
+   "fireHost": 10130.290839416
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-04-shutter-250/Runs/880FD3A9-B184-4D50-A58E-02630AAB9A47/result.json",
+   "runID": "880FD3A9-B184-4D50-A58E-02630AAB9A47",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "02A9C65E-1491-43C7-88ED-D7FEDC2C6E9C",
+   "returnedHost": 10129.973074916,
+   "a1Host": 10130.002196083,
+   "latencyMs": 29.12116699917533,
+   "fireHost": 10130.295172458
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-05-mode-aperture-priority/Runs/DAC0FE57-FE29-4618-AD0F-7DD82E03138A/result.json",
+   "runID": "DAC0FE57-FE29-4618-AD0F-7DD82E03138A",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "1BBC9C5D-87F5-496F-80D2-7F86B07DA7D8",
+   "returnedHost": 10163.721344208,
+   "a1Host": 10163.750430458,
+   "latencyMs": 29.086250000545988,
+   "fireHost": 10164.270010708
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-05-mode-aperture-priority/Runs/DAC0FE57-FE29-4618-AD0F-7DD82E03138A/result.json",
+   "runID": "DAC0FE57-FE29-4618-AD0F-7DD82E03138A",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "3388B854-F8BD-45CF-B81C-5D917D81C66F",
+   "returnedHost": 10163.724369541,
+   "a1Host": 10163.753037625,
+   "latencyMs": 28.668083999946248,
+   "fireHost": 10164.266722875
+  },
+  {
+   "file": "R22UsabilityGuards-v2/Trial9Isolated-v1/UI-v2/Row-05-mode-aperture-priority/Runs/DAC0FE57-FE29-4618-AD0F-7DD82E03138A/result.json",
+   "runID": "DAC0FE57-FE29-4618-AD0F-7DD82E03138A",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "A7EC37AF-3286-42AE-AA29-7ABD40BACCC1",
+   "returnedHost": 10163.726719333,
+   "a1Host": 10163.755575625,
+   "latencyMs": 28.856291999545647,
+   "fireHost": 10164.2728165
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-01-control-a2/Runs/0B9FDF8C-A5E6-4C8F-92BC-51D236B368DD/result.json",
+   "runID": "0B9FDF8C-A5E6-4C8F-92BC-51D236B368DD",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "168481E9-08B6-42E7-B73D-9C02CA2944C0",
+   "returnedHost": 5077.01272775,
+   "a1Host": 5077.041220958,
+   "latencyMs": 28.493208000327286,
+   "fireHost": 5077.705813416
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-01-control-a2/Runs/0B9FDF8C-A5E6-4C8F-92BC-51D236B368DD/result.json",
+   "runID": "0B9FDF8C-A5E6-4C8F-92BC-51D236B368DD",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "2FB83141-A35B-455D-96DF-9C133F9467DE",
+   "returnedHost": 5077.016257541,
+   "a1Host": 5077.043781625,
+   "latencyMs": 27.52408399919659,
+   "fireHost": 5077.709141875
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-01-control-a2/Runs/0B9FDF8C-A5E6-4C8F-92BC-51D236B368DD/result.json",
+   "runID": "0B9FDF8C-A5E6-4C8F-92BC-51D236B368DD",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "5CD08B58-A048-47A1-81A4-BCAA277A40C1",
+   "returnedHost": 5077.02424425,
+   "a1Host": 5077.053170416,
+   "latencyMs": 28.926166000019293,
+   "fireHost": 5077.712460166
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-02-iso-800/Runs/20A19B00-E510-4ABA-90FD-6687BB5D9AE4/result.json",
+   "runID": "20A19B00-E510-4ABA-90FD-6687BB5D9AE4",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "CC9E7586-0A0E-4F9E-AEC9-014B6AEE3C3D",
+   "returnedHost": 5099.825542833,
+   "a1Host": 5099.853941041,
+   "latencyMs": 28.398207999998704,
+   "fireHost": 5100.105731666
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-02-iso-800/Runs/20A19B00-E510-4ABA-90FD-6687BB5D9AE4/result.json",
+   "runID": "20A19B00-E510-4ABA-90FD-6687BB5D9AE4",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "6D47A65B-5EB1-4271-A5CB-E53FA3EE8A4E",
+   "returnedHost": 5099.8293995,
+   "a1Host": 5099.85634625,
+   "latencyMs": 26.946749999297026,
+   "fireHost": 5100.111529625
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-02-iso-800/Runs/20A19B00-E510-4ABA-90FD-6687BB5D9AE4/result.json",
+   "runID": "20A19B00-E510-4ABA-90FD-6687BB5D9AE4",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "B4D4605D-A8B7-4E40-9520-B82A7A8705FB",
+   "returnedHost": 5099.831954958,
+   "a1Host": 5099.858756041,
+   "latencyMs": 26.801082999554637,
+   "fireHost": 5100.108923166
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-03-iso400-shutter60/Runs/49506320-62ED-4919-80BE-76C1EA8E5926/result.json",
+   "runID": "49506320-62ED-4919-80BE-76C1EA8E5926",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "0F4892BB-71DF-4107-B6BB-D0172FD087E9",
+   "returnedHost": 5123.166542875,
+   "a1Host": 5123.196158958,
+   "latencyMs": 29.616082999382343,
+   "fireHost": 5123.50894525
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-03-iso400-shutter60/Runs/49506320-62ED-4919-80BE-76C1EA8E5926/result.json",
+   "runID": "49506320-62ED-4919-80BE-76C1EA8E5926",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "3FF784D9-9EAD-4FBE-A956-82E8896C59AB",
+   "returnedHost": 5123.185102666,
+   "a1Host": 5123.206467791,
+   "latencyMs": 21.365125000556873,
+   "fireHost": 5123.505705666
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-03-iso400-shutter60/Runs/49506320-62ED-4919-80BE-76C1EA8E5926/result.json",
+   "runID": "49506320-62ED-4919-80BE-76C1EA8E5926",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "7AFDAF95-B93A-4823-BCA0-FCB8A53819A2",
+   "returnedHost": 5123.186168333,
+   "a1Host": 5123.209116916,
+   "latencyMs": 22.948583000470535,
+   "fireHost": 5123.511881291
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-04-shutter-250/Runs/866F941D-78D5-4A08-ADBB-E1563274A54E/result.json",
+   "runID": "866F941D-78D5-4A08-ADBB-E1563274A54E",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "8A319343-7AC4-47FA-8A7D-CAA1731F485E",
+   "returnedHost": 5149.971790375,
+   "a1Host": 5149.999166916,
+   "latencyMs": 27.376541000194266,
+   "fireHost": 5150.511843375
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-04-shutter-250/Runs/866F941D-78D5-4A08-ADBB-E1563274A54E/result.json",
+   "runID": "866F941D-78D5-4A08-ADBB-E1563274A54E",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "0842716E-58BB-4388-82E3-C122ADE34B7B",
+   "returnedHost": 5149.983429875,
+   "a1Host": 5150.016122541,
+   "latencyMs": 32.692666000002646,
+   "fireHost": 5150.515123958
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r1/Row-04-shutter-250/Runs/866F941D-78D5-4A08-ADBB-E1563274A54E/result.json",
+   "runID": "866F941D-78D5-4A08-ADBB-E1563274A54E",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "8193E292-C1AD-44B7-B1D2-C71225079F64",
+   "returnedHost": 5149.986422833,
+   "a1Host": 5150.011556458,
+   "latencyMs": 25.133625000307802,
+   "fireHost": 5150.518356666
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-01-control-a2/Runs/56631302-C10C-4960-B818-B6811E66282B/result.json",
+   "runID": "56631302-C10C-4960-B818-B6811E66282B",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "339EF147-4BE8-4A4A-AE5A-6BED1BD347BA",
+   "returnedHost": 5339.091010041,
+   "a1Host": 5339.11975525,
+   "latencyMs": 28.74520899968047,
+   "fireHost": 5339.434788333
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-01-control-a2/Runs/56631302-C10C-4960-B818-B6811E66282B/result.json",
+   "runID": "56631302-C10C-4960-B818-B6811E66282B",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "07429D46-0EF6-49C7-BCC1-3181320AF9E2",
+   "returnedHost": 5339.093113125,
+   "a1Host": 5339.122199208,
+   "latencyMs": 29.086083000038343,
+   "fireHost": 5339.438025958
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-01-control-a2/Runs/56631302-C10C-4960-B818-B6811E66282B/result.json",
+   "runID": "56631302-C10C-4960-B818-B6811E66282B",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "0405D7A6-E5A4-44D7-AA2C-234DE355A71F",
+   "returnedHost": 5339.096344333,
+   "a1Host": 5339.125158875,
+   "latencyMs": 28.814541999963694,
+   "fireHost": 5339.440980291
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-02-iso-800/Runs/597FC9B9-0C57-4FA1-9FE6-5317F01FF53C/result.json",
+   "runID": "597FC9B9-0C57-4FA1-9FE6-5317F01FF53C",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "93DD090D-5D04-433F-91C4-3E433CB63922",
+   "returnedHost": 5380.1024135,
+   "a1Host": 5380.130212416,
+   "latencyMs": 27.798916000392637,
+   "fireHost": 5380.439728041
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-02-iso-800/Runs/597FC9B9-0C57-4FA1-9FE6-5317F01FF53C/result.json",
+   "runID": "597FC9B9-0C57-4FA1-9FE6-5317F01FF53C",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "D43B02EB-ED14-4F7F-B7C7-2059F2C46D3B",
+   "returnedHost": 5380.106305916,
+   "a1Host": 5380.13301625,
+   "latencyMs": 26.71033400019951,
+   "fireHost": 5380.434421333
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-02-iso-800/Runs/597FC9B9-0C57-4FA1-9FE6-5317F01FF53C/result.json",
+   "runID": "597FC9B9-0C57-4FA1-9FE6-5317F01FF53C",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "7E6F6577-A029-4ADE-AB33-7AACA82F3502",
+   "returnedHost": 5380.108267,
+   "a1Host": 5380.134796875,
+   "latencyMs": 26.529875000051106,
+   "fireHost": 5380.437202625
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-04-shutter-250/Runs/75C49F98-2B12-4E27-9A17-C586E15E6D45/result.json",
+   "runID": "75C49F98-2B12-4E27-9A17-C586E15E6D45",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "295C0DAC-6057-4CBA-9B58-2BBD303F3E75",
+   "returnedHost": 5411.182310666,
+   "a1Host": 5411.209795333,
+   "latencyMs": 27.484666999953333,
+   "fireHost": 5411.573592875
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-04-shutter-250/Runs/75C49F98-2B12-4E27-9A17-C586E15E6D45/result.json",
+   "runID": "75C49F98-2B12-4E27-9A17-C586E15E6D45",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "1C45197D-3D56-40AF-9343-4E0B46647ACD",
+   "returnedHost": 5411.196396125,
+   "a1Host": 5411.227405875,
+   "latencyMs": 31.009749999611813,
+   "fireHost": 5411.575772166
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-04-shutter-250/Runs/75C49F98-2B12-4E27-9A17-C586E15E6D45/result.json",
+   "runID": "75C49F98-2B12-4E27-9A17-C586E15E6D45",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "90D18FB3-06D0-4182-95A9-1E5D71549F6E",
+   "returnedHost": 5411.19782925,
+   "a1Host": 5411.230563208,
+   "latencyMs": 32.73395799988066,
+   "fireHost": 5411.571192833
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-06-wb-5600/Runs/1581A050-0008-4457-9763-27D24DD1308D/result.json",
+   "runID": "1581A050-0008-4457-9763-27D24DD1308D",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "AB54F472-8B07-454B-94E5-73E4216FD7B9",
+   "returnedHost": 5436.816309666,
+   "a1Host": 5436.846677375,
+   "latencyMs": 30.367708999619936,
+   "fireHost": 5437.137467958
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-06-wb-5600/Runs/1581A050-0008-4457-9763-27D24DD1308D/result.json",
+   "runID": "1581A050-0008-4457-9763-27D24DD1308D",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "F8ED6812-3EA8-4BE8-9CE7-F09AC933C8DF",
+   "returnedHost": 5436.818786583,
+   "a1Host": 5436.848583958,
+   "latencyMs": 29.79737500027113,
+   "fireHost": 5437.139812375
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r2/Row-06-wb-5600/Runs/1581A050-0008-4457-9763-27D24DD1308D/result.json",
+   "runID": "1581A050-0008-4457-9763-27D24DD1308D",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "22C8E262-9278-4F39-AD23-CDE757E03F9C",
+   "returnedHost": 5436.82168675,
+   "a1Host": 5436.850633625,
+   "latencyMs": 28.94687500065629,
+   "fireHost": 5437.142101083
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-01-control-a2/Runs/C7160D94-E184-479C-90FC-BFDFBF0D910B/result.json",
+   "runID": "C7160D94-E184-479C-90FC-BFDFBF0D910B",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "2375EF05-DA0F-4A38-A06B-D49F86D4E253",
+   "returnedHost": 5631.409900458,
+   "a1Host": 5631.438959875,
+   "latencyMs": 29.05941700009862,
+   "fireHost": 5631.944222583
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-01-control-a2/Runs/C7160D94-E184-479C-90FC-BFDFBF0D910B/result.json",
+   "runID": "C7160D94-E184-479C-90FC-BFDFBF0D910B",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "D2166703-E540-4232-A91D-6801431AEC92",
+   "returnedHost": 5631.41173,
+   "a1Host": 5631.441168875,
+   "latencyMs": 29.438874999868858,
+   "fireHost": 5631.941612333
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-01-control-a2/Runs/C7160D94-E184-479C-90FC-BFDFBF0D910B/result.json",
+   "runID": "C7160D94-E184-479C-90FC-BFDFBF0D910B",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "86B55482-280A-4804-8486-565A80ADF4FD",
+   "returnedHost": 5631.413947375,
+   "a1Host": 5631.44378625,
+   "latencyMs": 29.83887499976845,
+   "fireHost": 5631.938802291
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-02-iso-800/Runs/6FC03BA1-0C20-4235-9759-79F0DD3D474F/result.json",
+   "runID": "6FC03BA1-0C20-4235-9759-79F0DD3D474F",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "DBAFBD85-6E99-48FB-B6B8-FDE3D8B6D473",
+   "returnedHost": 5653.034990708,
+   "a1Host": 5653.057051958,
+   "latencyMs": 22.061249999751453,
+   "fireHost": 5653.405655
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-02-iso-800/Runs/6FC03BA1-0C20-4235-9759-79F0DD3D474F/result.json",
+   "runID": "6FC03BA1-0C20-4235-9759-79F0DD3D474F",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "B40CAA2A-36D9-4896-8358-2A4DC03A0373",
+   "returnedHost": 5653.037604125,
+   "a1Host": 5653.059002291,
+   "latencyMs": 21.398165999926277,
+   "fireHost": 5653.411119916
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-02-iso-800/Runs/6FC03BA1-0C20-4235-9759-79F0DD3D474F/result.json",
+   "runID": "6FC03BA1-0C20-4235-9759-79F0DD3D474F",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "CA2C64C5-3FE6-41CA-BEFF-CF4D3DB06CAC",
+   "returnedHost": 5653.039956541,
+   "a1Host": 5653.061596333,
+   "latencyMs": 21.63979200031463,
+   "fireHost": 5653.408600708
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-03-iso400-shutter60/Runs/35E4B179-7174-41F8-A8C5-1DD41B327E33/result.json",
+   "runID": "35E4B179-7174-41F8-A8C5-1DD41B327E33",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "83401C3E-B72C-4D7B-BD6D-CEEDEEA00F18",
+   "returnedHost": 5689.507184791,
+   "a1Host": 5689.536151958,
+   "latencyMs": 28.967166999791516,
+   "fireHost": 5689.878294583
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-03-iso400-shutter60/Runs/35E4B179-7174-41F8-A8C5-1DD41B327E33/result.json",
+   "runID": "35E4B179-7174-41F8-A8C5-1DD41B327E33",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "45ADBE49-C02A-42FD-9C09-02EE972F4F6E",
+   "returnedHost": 5689.510626125,
+   "a1Host": 5689.539221125,
+   "latencyMs": 28.594999999768334,
+   "fireHost": 5689.880900958
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-03-iso400-shutter60/Runs/35E4B179-7174-41F8-A8C5-1DD41B327E33/result.json",
+   "runID": "35E4B179-7174-41F8-A8C5-1DD41B327E33",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "9ED8791D-B5C2-4B1E-AE5A-D78DA51D2A64",
+   "returnedHost": 5689.513682916,
+   "a1Host": 5689.541287333,
+   "latencyMs": 27.60441699956573,
+   "fireHost": 5689.87562775
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-04-shutter-250/Runs/59E2787E-660A-4B6C-AEED-8FF5F1213F7C/result.json",
+   "runID": "59E2787E-660A-4B6C-AEED-8FF5F1213F7C",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "9A890260-FA5A-4540-A579-E88B01607A93",
+   "returnedHost": 5722.612887708,
+   "a1Host": 5722.641852875,
+   "latencyMs": 28.96516700002394,
+   "fireHost": 5722.914387958
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-04-shutter-250/Runs/59E2787E-660A-4B6C-AEED-8FF5F1213F7C/result.json",
+   "runID": "59E2787E-660A-4B6C-AEED-8FF5F1213F7C",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "7ABBCDFC-1DDF-4CE2-8AF8-8F297249BEBD",
+   "returnedHost": 5722.615238916,
+   "a1Host": 5722.643806958,
+   "latencyMs": 28.568042000188143,
+   "fireHost": 5722.911423625
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-04-shutter-250/Runs/59E2787E-660A-4B6C-AEED-8FF5F1213F7C/result.json",
+   "runID": "59E2787E-660A-4B6C-AEED-8FF5F1213F7C",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "A2586A58-BACB-491F-90DA-731A06548813",
+   "returnedHost": 5722.617273166,
+   "a1Host": 5722.646381041,
+   "latencyMs": 29.10787499968137,
+   "fireHost": 5722.917372041
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-06-wb-5600/Runs/9D291528-E243-42EA-9C01-CBC5E8F14841/result.json",
+   "runID": "9D291528-E243-42EA-9C01-CBC5E8F14841",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "53027553-0AE1-4241-9164-5A136E5A827A",
+   "returnedHost": 5761.74607075,
+   "a1Host": 5761.774637333,
+   "latencyMs": 28.566582999701495,
+   "fireHost": 5762.350445625
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-06-wb-5600/Runs/9D291528-E243-42EA-9C01-CBC5E8F14841/result.json",
+   "runID": "9D291528-E243-42EA-9C01-CBC5E8F14841",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "3E3FC341-B77F-411D-A57E-884A4944158E",
+   "returnedHost": 5761.748248666,
+   "a1Host": 5761.776587083,
+   "latencyMs": 28.33841699975892,
+   "fireHost": 5762.355611416
+  },
+  {
+   "file": "R22UsabilityGuards-v3/UI-v3c/Matrix-r3/Row-06-wb-5600/Runs/9D291528-E243-42EA-9C01-CBC5E8F14841/result.json",
+   "runID": "9D291528-E243-42EA-9C01-CBC5E8F14841",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "79805D79-9614-44A6-B387-DE0B552FF95E",
+   "returnedHost": 5761.750011958,
+   "a1Host": 5761.779121291,
+   "latencyMs": 29.109332999723847,
+   "fireHost": 5762.35311775
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-01-control-a2/Runs/A5C9922A-361F-447C-91F0-240334F927AD/result.json",
+   "runID": "A5C9922A-361F-447C-91F0-240334F927AD",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "A28B5F8F-10DF-4A97-9A93-97C503B62723",
+   "returnedHost": 8788.347875791,
+   "a1Host": 8788.3761245,
+   "latencyMs": 28.248709000763483,
+   "fireHost": 8788.727863541
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-01-control-a2/Runs/A5C9922A-361F-447C-91F0-240334F927AD/result.json",
+   "runID": "A5C9922A-361F-447C-91F0-240334F927AD",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "08D8E2B0-7DED-4CEA-A5D8-31896BECF6E3",
+   "returnedHost": 8788.366416583,
+   "a1Host": 8788.385643708,
+   "latencyMs": 19.227124999815715,
+   "fireHost": 8788.730147916
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-01-control-a2/Runs/A5C9922A-361F-447C-91F0-240334F927AD/result.json",
+   "runID": "A5C9922A-361F-447C-91F0-240334F927AD",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "BE8D54CA-D0BC-48A9-BC7A-61EB7EA84072",
+   "returnedHost": 8788.367416041,
+   "a1Host": 8788.388085291,
+   "latencyMs": 20.669250001446926,
+   "fireHost": 8788.732208333
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-02-iso-800/Runs/BBDA78D2-933E-4DAF-BA77-C8A8A0800E05/result.json",
+   "runID": "BBDA78D2-933E-4DAF-BA77-C8A8A0800E05",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "6D65D0FE-E96B-4F16-9329-168F5A46C6DE",
+   "returnedHost": 8825.9351795,
+   "a1Host": 8825.963684041,
+   "latencyMs": 28.504541000074823,
+   "fireHost": 8826.325267083
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-02-iso-800/Runs/BBDA78D2-933E-4DAF-BA77-C8A8A0800E05/result.json",
+   "runID": "BBDA78D2-933E-4DAF-BA77-C8A8A0800E05",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "D23EDD69-F8D5-42C3-A272-062CA371F87D",
+   "returnedHost": 8825.938756666,
+   "a1Host": 8825.966393416,
+   "latencyMs": 27.63674999914656,
+   "fireHost": 8826.327635041
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-02-iso-800/Runs/BBDA78D2-933E-4DAF-BA77-C8A8A0800E05/result.json",
+   "runID": "BBDA78D2-933E-4DAF-BA77-C8A8A0800E05",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "DDF34670-4B51-4411-900D-FBA1B449F4D5",
+   "returnedHost": 8825.954333833,
+   "a1Host": 8825.975710375,
+   "latencyMs": 21.376541999416077,
+   "fireHost": 8826.329912041
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-04-shutter-250/Runs/3F9A40CB-9FEB-498E-A8BF-AB35F8CEB188/result.json",
+   "runID": "3F9A40CB-9FEB-498E-A8BF-AB35F8CEB188",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "772B47E0-7A13-4AB2-A2AA-E7CD539AAD8D",
+   "returnedHost": 8877.892945083,
+   "a1Host": 8877.935819833,
+   "latencyMs": 42.87474999910046,
+   "fireHost": 8878.494564541
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-04-shutter-250/Runs/3F9A40CB-9FEB-498E-A8BF-AB35F8CEB188/result.json",
+   "runID": "3F9A40CB-9FEB-498E-A8BF-AB35F8CEB188",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "EC850189-7879-4C4C-8EBC-5CC61A36C47E",
+   "returnedHost": 8877.896448541,
+   "a1Host": 8877.938882208,
+   "latencyMs": 42.43366700029583,
+   "fireHost": 8878.497294708
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-04-shutter-250/Runs/3F9A40CB-9FEB-498E-A8BF-AB35F8CEB188/result.json",
+   "runID": "3F9A40CB-9FEB-498E-A8BF-AB35F8CEB188",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "742F55B3-D780-4C6C-973F-BDC1775DA007",
+   "returnedHost": 8877.905463833,
+   "a1Host": 8877.933954208,
+   "latencyMs": 28.490374999819323,
+   "fireHost": 8878.500021625
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-05-mode-aperture-priority/Runs/014C2B76-5C44-4330-97EC-3566C102C629/result.json",
+   "runID": "014C2B76-5C44-4330-97EC-3566C102C629",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "E8078E7A-B7F0-443B-8CB0-20092579B878",
+   "returnedHost": 8899.028790416,
+   "a1Host": 8899.059760583,
+   "latencyMs": 30.970167001214577,
+   "fireHost": 8899.362492
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-05-mode-aperture-priority/Runs/014C2B76-5C44-4330-97EC-3566C102C629/result.json",
+   "runID": "014C2B76-5C44-4330-97EC-3566C102C629",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "AEDB0815-5F49-407B-9059-9700D96394F3",
+   "returnedHost": 8899.03213625,
+   "a1Host": 8899.059758958,
+   "latencyMs": 27.6227079993987,
+   "fireHost": 8899.360609291
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-05-mode-aperture-priority/Runs/014C2B76-5C44-4330-97EC-3566C102C629/result.json",
+   "runID": "014C2B76-5C44-4330-97EC-3566C102C629",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "1BD10C87-F264-4BA3-B004-EC3CC3541074",
+   "returnedHost": 8899.035800875,
+   "a1Host": 8899.061555333,
+   "latencyMs": 25.754457999937586,
+   "fireHost": 8899.358726875
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-07-wb-auto/Runs/82CCDFFE-44E7-45A5-894A-958CC0C0538D/result.json",
+   "runID": "82CCDFFE-44E7-45A5-894A-958CC0C0538D",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "A5E8D788-56E3-4593-AA8E-EEF329A0D464",
+   "returnedHost": 8937.92320125,
+   "a1Host": 8937.951744333,
+   "latencyMs": 28.543083000840852,
+   "fireHost": 8938.241909
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-07-wb-auto/Runs/82CCDFFE-44E7-45A5-894A-958CC0C0538D/result.json",
+   "runID": "82CCDFFE-44E7-45A5-894A-958CC0C0538D",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "C8895A7C-2792-4C28-A06F-AEB3837DB96C",
+   "returnedHost": 8937.927054833,
+   "a1Host": 8937.954195208,
+   "latencyMs": 27.140374999362393,
+   "fireHost": 8938.244346541
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r1/Row-07-wb-auto/Runs/82CCDFFE-44E7-45A5-894A-958CC0C0538D/result.json",
+   "runID": "82CCDFFE-44E7-45A5-894A-958CC0C0538D",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "5BA0F5C4-ECCA-4CF6-A34E-2028D97345A8",
+   "returnedHost": 8937.930198583,
+   "a1Host": 8937.9572565,
+   "latencyMs": 27.057916999183362,
+   "fireHost": 8938.239306416
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-01-control-a2/Runs/D33D6425-E277-40D9-AE23-CC2477836666/result.json",
+   "runID": "D33D6425-E277-40D9-AE23-CC2477836666",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "CEF7DD97-56CE-43EB-B8FF-04A6D4AA9533",
+   "returnedHost": 9468.010295625,
+   "a1Host": 9468.03775175,
+   "latencyMs": 27.456125000753673,
+   "fireHost": 9468.568284625
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-01-control-a2/Runs/D33D6425-E277-40D9-AE23-CC2477836666/result.json",
+   "runID": "D33D6425-E277-40D9-AE23-CC2477836666",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "3AF82E28-0791-43D2-B853-CD6A72A300A4",
+   "returnedHost": 9468.022185916,
+   "a1Host": 9468.050647708,
+   "latencyMs": 28.461792000598507,
+   "fireHost": 9468.571216708
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-01-control-a2/Runs/D33D6425-E277-40D9-AE23-CC2477836666/result.json",
+   "runID": "D33D6425-E277-40D9-AE23-CC2477836666",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "59521B81-3533-4B00-9F1A-3FD23E6E7269",
+   "returnedHost": 9468.02703275,
+   "a1Host": 9468.055601958,
+   "latencyMs": 28.569207999680657,
+   "fireHost": 9468.56477425
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-02-iso-800/Runs/6A037458-85AC-4858-B740-914B5661C2FE/result.json",
+   "runID": "6A037458-85AC-4858-B740-914B5661C2FE",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "D954B9B3-A1F3-4ADA-860C-033EB8F46341",
+   "returnedHost": 9489.509615,
+   "a1Host": 9489.538182083,
+   "latencyMs": 28.567082999870763,
+   "fireHost": 9489.83100175
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-02-iso-800/Runs/6A037458-85AC-4858-B740-914B5661C2FE/result.json",
+   "runID": "6A037458-85AC-4858-B740-914B5661C2FE",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "E3E7E3F7-2B9D-42DD-B0C5-449A7CF540AB",
+   "returnedHost": 9489.518653416,
+   "a1Host": 9489.547691208,
+   "latencyMs": 29.037791999144247,
+   "fireHost": 9489.83409925
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-02-iso-800/Runs/6A037458-85AC-4858-B740-914B5661C2FE/result.json",
+   "runID": "6A037458-85AC-4858-B740-914B5661C2FE",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "F51AC3B5-50B0-47B0-830F-25F7C6BEC081",
+   "returnedHost": 9489.521353125,
+   "a1Host": 9489.550213125,
+   "latencyMs": 28.860000000349828,
+   "fireHost": 9489.837370291
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-03-iso400-shutter60/Runs/E2C24DDC-6E55-47FC-B1FD-C0F3598C034A/result.json",
+   "runID": "E2C24DDC-6E55-47FC-B1FD-C0F3598C034A",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "9A324C10-9AE6-4A82-BC6D-B7458162E845",
+   "returnedHost": 9512.738812541,
+   "a1Host": 9512.767811416,
+   "latencyMs": 28.99887500097975,
+   "fireHost": 9513.297618708
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-03-iso400-shutter60/Runs/E2C24DDC-6E55-47FC-B1FD-C0F3598C034A/result.json",
+   "runID": "E2C24DDC-6E55-47FC-B1FD-C0F3598C034A",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "DF2DBC87-C7CD-4FCE-950D-31F116BB102C",
+   "returnedHost": 9512.744997458,
+   "a1Host": 9512.773317041,
+   "latencyMs": 28.319582999756676,
+   "fireHost": 9513.30060775
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-03-iso400-shutter60/Runs/E2C24DDC-6E55-47FC-B1FD-C0F3598C034A/result.json",
+   "runID": "E2C24DDC-6E55-47FC-B1FD-C0F3598C034A",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "835B79CB-C80F-4569-BBCB-D2F9667AEF19",
+   "returnedHost": 9512.752304458,
+   "a1Host": 9512.780813958,
+   "latencyMs": 28.509499999927357,
+   "fireHost": 9513.3031975
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-04-shutter-250/Runs/E2E608A3-5585-4C02-985C-8DEF95F5E30B/result.json",
+   "runID": "E2E608A3-5585-4C02-985C-8DEF95F5E30B",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "5C3604D8-5576-4D02-8567-987183F68B1A",
+   "returnedHost": 9535.630485958,
+   "a1Host": 9535.658463791,
+   "latencyMs": 27.977833000477403,
+   "fireHost": 9535.967466916
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-04-shutter-250/Runs/E2E608A3-5585-4C02-985C-8DEF95F5E30B/result.json",
+   "runID": "E2E608A3-5585-4C02-985C-8DEF95F5E30B",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "BCBF8807-4DFC-4BD2-8D52-FD18F6E3F99E",
+   "returnedHost": 9535.634619208,
+   "a1Host": 9535.660822708,
+   "latencyMs": 26.203499999610358,
+   "fireHost": 9535.964391583
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-04-shutter-250/Runs/E2E608A3-5585-4C02-985C-8DEF95F5E30B/result.json",
+   "runID": "E2E608A3-5585-4C02-985C-8DEF95F5E30B",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "FF0BAC19-5291-4F4D-9453-212636A7A1C9",
+   "returnedHost": 9535.637754375,
+   "a1Host": 9535.664026666,
+   "latencyMs": 26.272290999258985,
+   "fireHost": 9535.97017025
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-05-mode-aperture-priority/Runs/06A8BE9F-4B25-4606-8A12-289B7F239363/result.json",
+   "runID": "06A8BE9F-4B25-4606-8A12-289B7F239363",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "7847D28B-F71B-489C-A50B-C083B19B1FD7",
+   "returnedHost": 9568.445132,
+   "a1Host": 9568.462935958,
+   "latencyMs": 17.803957998694386,
+   "fireHost": 9568.776433583
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-05-mode-aperture-priority/Runs/06A8BE9F-4B25-4606-8A12-289B7F239363/result.json",
+   "runID": "06A8BE9F-4B25-4606-8A12-289B7F239363",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "8B54E9D7-896F-4655-A371-2FE0F0CC0A05",
+   "returnedHost": 9568.446357958,
+   "a1Host": 9568.466082208,
+   "latencyMs": 19.724249999853782,
+   "fireHost": 9568.778704416
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-05-mode-aperture-priority/Runs/06A8BE9F-4B25-4606-8A12-289B7F239363/result.json",
+   "runID": "06A8BE9F-4B25-4606-8A12-289B7F239363",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "F66AE1C3-1DA0-4139-AD49-8F239EAECF23",
+   "returnedHost": 9568.447443875,
+   "a1Host": 9568.468597041,
+   "latencyMs": 21.15316599883954,
+   "fireHost": 9568.773997791
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-06-wb-5600/Runs/46D07A02-1714-4800-B111-FBB70CF3C444/result.json",
+   "runID": "46D07A02-1714-4800-B111-FBB70CF3C444",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "7855B9F0-5E4B-42FF-9E2B-8C667FC31870",
+   "returnedHost": 9611.393787875,
+   "a1Host": 9611.423153208,
+   "latencyMs": 29.36533299907751,
+   "fireHost": 9612.037405666
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-06-wb-5600/Runs/46D07A02-1714-4800-B111-FBB70CF3C444/result.json",
+   "runID": "46D07A02-1714-4800-B111-FBB70CF3C444",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "C5802671-A9E1-48D2-AFF7-280354E6BF22",
+   "returnedHost": 9611.397170291,
+   "a1Host": 9611.426328125,
+   "latencyMs": 29.1578340002161,
+   "fireHost": 9612.043082916
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-06-wb-5600/Runs/46D07A02-1714-4800-B111-FBB70CF3C444/result.json",
+   "runID": "46D07A02-1714-4800-B111-FBB70CF3C444",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "D9A548A2-FFA3-406D-93D9-CA3D8DFC7D64",
+   "returnedHost": 9611.407132125,
+   "a1Host": 9611.435981916,
+   "latencyMs": 28.84979100053897,
+   "fireHost": 9612.040330291
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-07-wb-auto/Runs/442232A2-D53C-4859-9983-A0A230A334F7/result.json",
+   "runID": "442232A2-D53C-4859-9983-A0A230A334F7",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "5C926CC7-CC76-44BE-AAC1-8196FAF2AE69",
+   "returnedHost": 9634.961299625,
+   "a1Host": 9634.988755541,
+   "latencyMs": 27.455916000690195,
+   "fireHost": 9635.339964458
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-07-wb-auto/Runs/442232A2-D53C-4859-9983-A0A230A334F7/result.json",
+   "runID": "442232A2-D53C-4859-9983-A0A230A334F7",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "5650408D-A9A1-46CE-9E49-18EC45CB812E",
+   "returnedHost": 9634.965388791,
+   "a1Host": 9634.991331041,
+   "latencyMs": 25.942249998479383,
+   "fireHost": 9635.342851958
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/Matrix-r2/Row-07-wb-auto/Runs/442232A2-D53C-4859-9983-A0A230A334F7/result.json",
+   "runID": "442232A2-D53C-4859-9983-A0A230A334F7",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "3691B6D7-8BF8-48A5-8171-B9DC90820E1A",
+   "returnedHost": 9634.976102375,
+   "a1Host": 9635.001154541,
+   "latencyMs": 25.052166000023135,
+   "fireHost": 9635.337400875
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/MidSessionISO-r2/Runs/186F9F15-A02E-4616-B8B5-32A041EA666E/result.json",
+   "runID": "186F9F15-A02E-4616-B8B5-32A041EA666E",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "A5AE1B5E-CFFE-4099-BEDD-2959BF1D5DAD",
+   "returnedHost": 9869.278705041,
+   "a1Host": 9869.307855458,
+   "latencyMs": 29.150416999982554,
+   "fireHost": 9869.66339525
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/MidSessionISO-r2/Runs/186F9F15-A02E-4616-B8B5-32A041EA666E/result.json",
+   "runID": "186F9F15-A02E-4616-B8B5-32A041EA666E",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "8FE177CF-804C-48DA-BC7A-CC2BED752161",
+   "returnedHost": 9869.282843875,
+   "a1Host": 9869.310270916,
+   "latencyMs": 27.427040999100427,
+   "fireHost": 9869.660569541
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/MidSessionISO-r2/Runs/186F9F15-A02E-4616-B8B5-32A041EA666E/result.json",
+   "runID": "186F9F15-A02E-4616-B8B5-32A041EA666E",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "164FE7AC-E162-44E8-A21F-20F3EF860BE6",
+   "returnedHost": 9869.293087375,
+   "a1Host": 9869.319120875,
+   "latencyMs": 26.03350000026694,
+   "fireHost": 9869.666271958
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/MidSessionISO-r2/Runs/51B42022-DFF2-451E-9F6C-D6880F6C5AED/result.json",
+   "runID": "51B42022-DFF2-451E-9F6C-D6880F6C5AED",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "BBFBD198-E901-4EDE-821C-98E3F6445DE6",
+   "returnedHost": 9881.547501166,
+   "a1Host": 9881.576877458,
+   "latencyMs": 29.376291999142268,
+   "fireHost": 9881.896518291
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/MidSessionISO-r2/Runs/51B42022-DFF2-451E-9F6C-D6880F6C5AED/result.json",
+   "runID": "51B42022-DFF2-451E-9F6C-D6880F6C5AED",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "8F9CF42C-CE68-457E-9B13-946106943E91",
+   "returnedHost": 9881.549973333,
+   "a1Host": 9881.579891791,
+   "latencyMs": 29.918457999883685,
+   "fireHost": 9881.893428083
+  },
+  {
+   "file": "R22UsabilityGuards-v4/UI-v4/MidSessionISO-r2/Runs/51B42022-DFF2-451E-9F6C-D6880F6C5AED/result.json",
+   "runID": "51B42022-DFF2-451E-9F6C-D6880F6C5AED",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "BDE0922E-D88E-4242-94FE-99F3F402F7CB",
+   "returnedHost": 9881.560379375,
+   "a1Host": 9881.589347041,
+   "latencyMs": 28.967665999516612,
+   "fireHost": 9881.899111541
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-01-control-a2/Runs/AF376600-A8F6-4C44-A61E-CEFADF22260B/result.json",
+   "runID": "AF376600-A8F6-4C44-A61E-CEFADF22260B",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "33261D81-44A0-404C-AAA6-80533F00E62B",
+   "returnedHost": 10504.197565041,
+   "a1Host": 10504.227235416,
+   "latencyMs": 29.670374999113847,
+   "fireHost": 10504.734467333
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-01-control-a2/Runs/AF376600-A8F6-4C44-A61E-CEFADF22260B/result.json",
+   "runID": "AF376600-A8F6-4C44-A61E-CEFADF22260B",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "E5ABF7D1-C083-43C3-A96F-DC8A691EF260",
+   "returnedHost": 10504.21013325,
+   "a1Host": 10504.239550958,
+   "latencyMs": 29.41770799952792,
+   "fireHost": 10504.737108458
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-01-control-a2/Runs/AF376600-A8F6-4C44-A61E-CEFADF22260B/result.json",
+   "runID": "AF376600-A8F6-4C44-A61E-CEFADF22260B",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "B6723DF7-B60A-4E8C-BCA3-22255D3D053B",
+   "returnedHost": 10504.215382208,
+   "a1Host": 10504.24467625,
+   "latencyMs": 29.294042000401532,
+   "fireHost": 10504.731636458
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-02-iso-800/Runs/139724E2-C4E7-4281-949E-235DEFD9EF6F/result.json",
+   "runID": "139724E2-C4E7-4281-949E-235DEFD9EF6F",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "6F1B5EF7-BB74-4DDA-89C4-79A035FA54DB",
+   "returnedHost": 10526.205900291,
+   "a1Host": 10526.245215708,
+   "latencyMs": 39.31541700148955,
+   "fireHost": 10526.5967275
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-02-iso-800/Runs/139724E2-C4E7-4281-949E-235DEFD9EF6F/result.json",
+   "runID": "139724E2-C4E7-4281-949E-235DEFD9EF6F",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "B0AE7CC5-4095-43C6-BE02-E57CAAABB1E9",
+   "returnedHost": 10526.209588916,
+   "a1Host": 10526.252078875,
+   "latencyMs": 42.4899590016139,
+   "fireHost": 10526.593865625
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-02-iso-800/Runs/139724E2-C4E7-4281-949E-235DEFD9EF6F/result.json",
+   "runID": "139724E2-C4E7-4281-949E-235DEFD9EF6F",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "6BB86250-896D-47F5-86FF-544C924D9B60",
+   "returnedHost": 10526.218420333,
+   "a1Host": 10526.247864875,
+   "latencyMs": 29.44454200041946,
+   "fireHost": 10526.599645916
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-03-iso400-shutter60/Runs/BFD1A35D-8371-4517-8CAC-9F24C7FD753E/result.json",
+   "runID": "BFD1A35D-8371-4517-8CAC-9F24C7FD753E",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "B8260484-ADDB-4E21-B170-60FAAA5B173C",
+   "returnedHost": 10550.667175791,
+   "a1Host": 10550.695429833,
+   "latencyMs": 28.2540419993893,
+   "fireHost": 10551.174429416
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-03-iso400-shutter60/Runs/BFD1A35D-8371-4517-8CAC-9F24C7FD753E/result.json",
+   "runID": "BFD1A35D-8371-4517-8CAC-9F24C7FD753E",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "14BD4FD5-0677-4F61-906E-0C6423A3BFC6",
+   "returnedHost": 10550.671180458,
+   "a1Host": 10550.697842208,
+   "latencyMs": 26.66174999831128,
+   "fireHost": 10551.172372
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-03-iso400-shutter60/Runs/BFD1A35D-8371-4517-8CAC-9F24C7FD753E/result.json",
+   "runID": "BFD1A35D-8371-4517-8CAC-9F24C7FD753E",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "0B894AF1-03A4-4090-8299-4D5017872E95",
+   "returnedHost": 10550.675429583,
+   "a1Host": 10550.700455916,
+   "latencyMs": 25.026332999914302,
+   "fireHost": 10551.170165916
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-04-shutter-250/Runs/648CF666-14E0-4299-83E2-B83015BADFAC/result.json",
+   "runID": "648CF666-14E0-4299-83E2-B83015BADFAC",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "A51C267F-4C09-4FA5-9ACA-B5CDA698EE70",
+   "returnedHost": 10571.952994958,
+   "a1Host": 10571.982456833,
+   "latencyMs": 29.461875001288718,
+   "fireHost": 10572.330618375
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-04-shutter-250/Runs/648CF666-14E0-4299-83E2-B83015BADFAC/result.json",
+   "runID": "648CF666-14E0-4299-83E2-B83015BADFAC",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "50ACEB15-87AE-47C2-8D77-EE9A87BC20DB",
+   "returnedHost": 10571.955390958,
+   "a1Host": 10571.984949208,
+   "latencyMs": 29.558249998444808,
+   "fireHost": 10572.332889
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-04-shutter-250/Runs/648CF666-14E0-4299-83E2-B83015BADFAC/result.json",
+   "runID": "648CF666-14E0-4299-83E2-B83015BADFAC",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "25D5E191-B65D-4E56-B09C-B733525D7130",
+   "returnedHost": 10571.957810375,
+   "a1Host": 10571.987503375,
+   "latencyMs": 29.693000000406755,
+   "fireHost": 10572.328277583
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-05-mode-aperture-priority/Runs/19C352DB-1AF5-499C-9966-0D600F845FE7/result.json",
+   "runID": "19C352DB-1AF5-499C-9966-0D600F845FE7",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "9067936E-3EDE-484A-A38B-24392201EC54",
+   "returnedHost": 10602.34089175,
+   "a1Host": 10602.372379958,
+   "latencyMs": 31.488208000155282,
+   "fireHost": 10602.663173166
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-05-mode-aperture-priority/Runs/19C352DB-1AF5-499C-9966-0D600F845FE7/result.json",
+   "runID": "19C352DB-1AF5-499C-9966-0D600F845FE7",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "DD652F8E-383A-4E9C-8FEC-43DD15B8F7C8",
+   "returnedHost": 10602.343308375,
+   "a1Host": 10602.363093625,
+   "latencyMs": 19.78524999867659,
+   "fireHost": 10602.666315958
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-05-mode-aperture-priority/Runs/19C352DB-1AF5-499C-9966-0D600F845FE7/result.json",
+   "runID": "19C352DB-1AF5-499C-9966-0D600F845FE7",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "A37FEBE8-CE57-494C-A8A3-F404B578BDC2",
+   "returnedHost": 10602.346856625,
+   "a1Host": 10602.375137583,
+   "latencyMs": 28.280958000323153,
+   "fireHost": 10602.669496125
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-06-wb-5600/Runs/4BC93267-754E-4951-9E61-D10EA59BB5C7/result.json",
+   "runID": "4BC93267-754E-4951-9E61-D10EA59BB5C7",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "A032006D-70D0-4E16-A24B-21E27E384A63",
+   "returnedHost": 10624.558491625,
+   "a1Host": 10624.587546958,
+   "latencyMs": 29.05533299963281,
+   "fireHost": 10624.897723083
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-06-wb-5600/Runs/4BC93267-754E-4951-9E61-D10EA59BB5C7/result.json",
+   "runID": "4BC93267-754E-4951-9E61-D10EA59BB5C7",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "77DF6342-5650-4C9A-AFAC-F8234E1161F1",
+   "returnedHost": 10624.562297041,
+   "a1Host": 10624.590843208,
+   "latencyMs": 28.546166999149136,
+   "fireHost": 10624.900817125
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-06-wb-5600/Runs/4BC93267-754E-4951-9E61-D10EA59BB5C7/result.json",
+   "runID": "4BC93267-754E-4951-9E61-D10EA59BB5C7",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "088CF6AD-C0E1-4C22-A97C-7138A5610972",
+   "returnedHost": 10624.566152583,
+   "a1Host": 10624.593222666,
+   "latencyMs": 27.07008300058078,
+   "fireHost": 10624.90346625
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-07-wb-auto/Runs/910DA8AA-7952-459A-B980-CFC9B4341B72/result.json",
+   "runID": "910DA8AA-7952-459A-B980-CFC9B4341B72",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "CA33DD69-908C-41ED-86FC-E273FE7937B9",
+   "returnedHost": 10645.906861958,
+   "a1Host": 10645.935824208,
+   "latencyMs": 28.96225000040431,
+   "fireHost": 10646.531542625
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-07-wb-auto/Runs/910DA8AA-7952-459A-B980-CFC9B4341B72/result.json",
+   "runID": "910DA8AA-7952-459A-B980-CFC9B4341B72",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "0C705533-7D6C-40F4-8A55-E7C21979A25E",
+   "returnedHost": 10645.910067041,
+   "a1Host": 10645.938356333,
+   "latencyMs": 28.28929199858976,
+   "fireHost": 10646.527116833
+  },
+  {
+   "file": "R22UsabilityGuards-v5/UI-v5/Matrix-r1/Row-07-wb-auto/Runs/910DA8AA-7952-459A-B980-CFC9B4341B72/result.json",
+   "runID": "910DA8AA-7952-459A-B980-CFC9B4341B72",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "38193C99-8D09-48B3-9006-E02D73068914",
+   "returnedHost": 10645.918671625,
+   "a1Host": 10645.947766208,
+   "latencyMs": 29.094583000187413,
+   "fireHost": 10646.529395458
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r1/Row-08-lens-ultrawide/Runs/7B87958C-FAB6-4EDE-B019-3EDBA98E479F/result.json",
+   "runID": "7B87958C-FAB6-4EDE-B019-3EDBA98E479F",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "7400E07D-9BE5-4E5E-9F41-7869568C0C92",
+   "returnedHost": 11802.034763916,
+   "a1Host": 11802.0635325,
+   "latencyMs": 28.768583999408293,
+   "fireHost": 11802.380244708
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r1/Row-08-lens-ultrawide/Runs/7B87958C-FAB6-4EDE-B019-3EDBA98E479F/result.json",
+   "runID": "7B87958C-FAB6-4EDE-B019-3EDBA98E479F",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "8FA4A2DD-68F5-4310-86E7-F566A5C808C4",
+   "returnedHost": 11802.038130416,
+   "a1Host": 11802.065992,
+   "latencyMs": 27.86158399976557,
+   "fireHost": 11802.377860166
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r1/Row-08-lens-ultrawide/Runs/7B87958C-FAB6-4EDE-B019-3EDBA98E479F/result.json",
+   "runID": "7B87958C-FAB6-4EDE-B019-3EDBA98E479F",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "CC8FE745-FE2B-4A8A-98AF-BF57B78CE5EA",
+   "returnedHost": 11802.041260583,
+   "a1Host": 11802.068561833,
+   "latencyMs": 27.301250000164146,
+   "fireHost": 11802.375518666
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r1/Row-09-lens-tele-iso400/Runs/CA02BD88-E0CC-4D2A-836F-12DFD3CCFD0B/result.json",
+   "runID": "CA02BD88-E0CC-4D2A-836F-12DFD3CCFD0B",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "7FC6D539-64B2-45AC-AFC5-3879005D1E41",
+   "returnedHost": 11825.854290958,
+   "a1Host": 11825.883111208,
+   "latencyMs": 28.820250001444947,
+   "fireHost": 11826.196417583
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r1/Row-09-lens-tele-iso400/Runs/CA02BD88-E0CC-4D2A-836F-12DFD3CCFD0B/result.json",
+   "runID": "CA02BD88-E0CC-4D2A-836F-12DFD3CCFD0B",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "058B19D6-2449-4849-94FD-632BDE374E2B",
+   "returnedHost": 11825.8571945,
+   "a1Host": 11825.887453833,
+   "latencyMs": 30.259332999776234,
+   "fireHost": 11826.193863166
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r1/Row-09-lens-tele-iso400/Runs/CA02BD88-E0CC-4D2A-836F-12DFD3CCFD0B/result.json",
+   "runID": "CA02BD88-E0CC-4D2A-836F-12DFD3CCFD0B",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "F568CED3-6EC0-454D-A75B-D629DF8D5A23",
+   "returnedHost": 11825.859295,
+   "a1Host": 11825.88804975,
+   "latencyMs": 28.75474999927974,
+   "fireHost": 11826.19866825
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-01-control-a2/Runs/472C8A5B-9E90-4626-9B3A-6423CC0DBF6E/result.json",
+   "runID": "472C8A5B-9E90-4626-9B3A-6423CC0DBF6E",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "9B1014C3-BC90-4BA9-8056-4A1838600750",
+   "returnedHost": 11865.980134958,
+   "a1Host": 11866.008711291,
+   "latencyMs": 28.57633300118323,
+   "fireHost": 11866.30884625
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-01-control-a2/Runs/472C8A5B-9E90-4626-9B3A-6423CC0DBF6E/result.json",
+   "runID": "472C8A5B-9E90-4626-9B3A-6423CC0DBF6E",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "509212BC-8A85-497C-8B90-68044294303C",
+   "returnedHost": 11865.983540375,
+   "a1Host": 11866.01124925,
+   "latencyMs": 27.708874999007094,
+   "fireHost": 11866.306034833
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-01-control-a2/Runs/472C8A5B-9E90-4626-9B3A-6423CC0DBF6E/result.json",
+   "runID": "472C8A5B-9E90-4626-9B3A-6423CC0DBF6E",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "80B959D9-E8B2-414C-9A86-38C7E6E3EB2E",
+   "returnedHost": 11865.98517025,
+   "a1Host": 11866.013501708,
+   "latencyMs": 28.331457999229315,
+   "fireHost": 11866.302766166
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-02-iso-800/Runs/B8153153-AF7F-410F-B493-C05A89B6C642/result.json",
+   "runID": "B8153153-AF7F-410F-B493-C05A89B6C642",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "72315FE5-23E6-441C-AC48-2962D7C41770",
+   "returnedHost": 11894.271777083,
+   "a1Host": 11894.2991125,
+   "latencyMs": 27.335417000358575,
+   "fireHost": 11895.141993541
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-02-iso-800/Runs/B8153153-AF7F-410F-B493-C05A89B6C642/result.json",
+   "runID": "B8153153-AF7F-410F-B493-C05A89B6C642",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "459D2536-6769-46AB-AC9F-C170E52744AB",
+   "returnedHost": 11894.299575958,
+   "a1Host": 11894.371275458,
+   "latencyMs": 71.69949999843084,
+   "fireHost": 11895.136030625
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-02-iso-800/Runs/B8153153-AF7F-410F-B493-C05A89B6C642/result.json",
+   "runID": "B8153153-AF7F-410F-B493-C05A89B6C642",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "6AB62B88-8C94-4527-BEC3-C2486931F06B",
+   "returnedHost": 11894.313343083,
+   "a1Host": 11894.386279625,
+   "latencyMs": 72.93654199929733,
+   "fireHost": 11895.13928575
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-03-iso400-shutter60/Runs/6C7E1C14-4DD8-4A13-87CA-39D5F3EC1CDF/result.json",
+   "runID": "6C7E1C14-4DD8-4A13-87CA-39D5F3EC1CDF",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "8C3AFD67-0BEB-4A46-804C-59CAF6B6A4E3",
+   "returnedHost": 11920.1425865,
+   "a1Host": 11920.171492958,
+   "latencyMs": 28.906457999255508,
+   "fireHost": 11920.807991333
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-03-iso400-shutter60/Runs/6C7E1C14-4DD8-4A13-87CA-39D5F3EC1CDF/result.json",
+   "runID": "6C7E1C14-4DD8-4A13-87CA-39D5F3EC1CDF",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "42BF25CD-EE4A-4968-9C99-A67EB8A25FA8",
+   "returnedHost": 11920.1454755,
+   "a1Host": 11920.173822291,
+   "latencyMs": 28.34679100124049,
+   "fireHost": 11920.804652625
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-03-iso400-shutter60/Runs/6C7E1C14-4DD8-4A13-87CA-39D5F3EC1CDF/result.json",
+   "runID": "6C7E1C14-4DD8-4A13-87CA-39D5F3EC1CDF",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "09F58603-92F8-451B-8A56-CD2C0099FDBC",
+   "returnedHost": 11920.147349458,
+   "a1Host": 11920.177052666,
+   "latencyMs": 29.70320799977344,
+   "fireHost": 11920.810604833
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-04-shutter-250/Runs/D66F2A27-E658-4EAC-AEF1-46F39BFA16B5/result.json",
+   "runID": "D66F2A27-E658-4EAC-AEF1-46F39BFA16B5",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "1CF6AAC6-7A72-4E8C-8CC7-07AAE4327032",
+   "returnedHost": 11942.423164083,
+   "a1Host": 11942.451606208,
+   "latencyMs": 28.442124999855878,
+   "fireHost": 11942.8064445
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-04-shutter-250/Runs/D66F2A27-E658-4EAC-AEF1-46F39BFA16B5/result.json",
+   "runID": "D66F2A27-E658-4EAC-AEF1-46F39BFA16B5",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "E6A8D193-8136-4C9F-9F7D-92097CAA039A",
+   "returnedHost": 11942.427089666,
+   "a1Host": 11942.454078708,
+   "latencyMs": 26.98904200042307,
+   "fireHost": 11942.803568958
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-04-shutter-250/Runs/D66F2A27-E658-4EAC-AEF1-46F39BFA16B5/result.json",
+   "runID": "D66F2A27-E658-4EAC-AEF1-46F39BFA16B5",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "7BB29138-E559-4E67-B5DC-681F9359689C",
+   "returnedHost": 11942.435773791,
+   "a1Host": 11942.46361375,
+   "latencyMs": 27.839959000630188,
+   "fireHost": 11942.809340875
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-05-mode-aperture-priority/Runs/27E189DA-A309-4A80-9967-CCBD94955B7C/result.json",
+   "runID": "27E189DA-A309-4A80-9967-CCBD94955B7C",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "8FD4A528-ECFD-4963-B052-B3E5F35BF315",
+   "returnedHost": 11962.685957875,
+   "a1Host": 11962.714293333,
+   "latencyMs": 28.33545799876447,
+   "fireHost": 11963.014576583
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-05-mode-aperture-priority/Runs/27E189DA-A309-4A80-9967-CCBD94955B7C/result.json",
+   "runID": "27E189DA-A309-4A80-9967-CCBD94955B7C",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "B0605A7A-D6DD-490B-A4E8-1BE56CE63ECF",
+   "returnedHost": 11962.6899415,
+   "a1Host": 11962.716732333,
+   "latencyMs": 26.79083299881313,
+   "fireHost": 11963.012053166
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-05-mode-aperture-priority/Runs/27E189DA-A309-4A80-9967-CCBD94955B7C/result.json",
+   "runID": "27E189DA-A309-4A80-9967-CCBD94955B7C",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "1C76B1C7-626F-402B-A0D3-AD6C7A43920D",
+   "returnedHost": 11962.692988333,
+   "a1Host": 11962.719928041,
+   "latencyMs": 26.93970800100942,
+   "fireHost": 11963.009438916
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-07-wb-auto/Runs/08546AFA-FDC0-412A-8FBD-AC457AD50F3F/result.json",
+   "runID": "08546AFA-FDC0-412A-8FBD-AC457AD50F3F",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "04620B62-76E1-4AAA-AACE-101E70C7C5F8",
+   "returnedHost": 12018.424959916,
+   "a1Host": 12018.453954416,
+   "latencyMs": 28.994500000408152,
+   "fireHost": 12018.824210083
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-07-wb-auto/Runs/08546AFA-FDC0-412A-8FBD-AC457AD50F3F/result.json",
+   "runID": "08546AFA-FDC0-412A-8FBD-AC457AD50F3F",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "E6BE9B1D-A3AB-451C-83F7-C0F5C438A4C3",
+   "returnedHost": 12018.439147333,
+   "a1Host": 12018.497066583,
+   "latencyMs": 57.9192500008503,
+   "fireHost": 12018.821430083
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-07-wb-auto/Runs/08546AFA-FDC0-412A-8FBD-AC457AD50F3F/result.json",
+   "runID": "08546AFA-FDC0-412A-8FBD-AC457AD50F3F",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "4BC41342-7B04-405A-B6B3-41D41C4A9159",
+   "returnedHost": 12018.454520333,
+   "a1Host": 12018.511985416,
+   "latencyMs": 57.465083000352024,
+   "fireHost": 12018.826645958
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-08-lens-ultrawide/Runs/3C67D8E5-BDDC-45A3-99F3-B62AC6E1AA13/result.json",
+   "runID": "3C67D8E5-BDDC-45A3-99F3-B62AC6E1AA13",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "671F18E9-2A18-40C9-8047-AA410630691F",
+   "returnedHost": 12039.414723166,
+   "a1Host": 12039.439624833,
+   "latencyMs": 24.90166699863039,
+   "fireHost": 12039.72700925
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-08-lens-ultrawide/Runs/3C67D8E5-BDDC-45A3-99F3-B62AC6E1AA13/result.json",
+   "runID": "3C67D8E5-BDDC-45A3-99F3-B62AC6E1AA13",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "9883EBE3-6C64-4445-B6D1-4A98BC1D114A",
+   "returnedHost": 12039.416712958,
+   "a1Host": 12039.442101041,
+   "latencyMs": 25.388083000507322,
+   "fireHost": 12039.729021791
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-08-lens-ultrawide/Runs/3C67D8E5-BDDC-45A3-99F3-B62AC6E1AA13/result.json",
+   "runID": "3C67D8E5-BDDC-45A3-99F3-B62AC6E1AA13",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "AB11B124-E8CE-4707-9F14-7F98725F2797",
+   "returnedHost": 12039.419591833,
+   "a1Host": 12039.444559666,
+   "latencyMs": 24.967833000118844,
+   "fireHost": 12039.730942833
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-09-lens-tele-iso400/Runs/DF377A5B-3CF1-4C3C-92FA-555D4F8201C3/result.json",
+   "runID": "DF377A5B-3CF1-4C3C-92FA-555D4F8201C3",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "CB0DE546-9F46-43C6-B8B1-16FF38DF2B00",
+   "returnedHost": 12062.722504916,
+   "a1Host": 12062.749317708,
+   "latencyMs": 26.812791998963803,
+   "fireHost": 12063.218678708
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-09-lens-tele-iso400/Runs/DF377A5B-3CF1-4C3C-92FA-555D4F8201C3/result.json",
+   "runID": "DF377A5B-3CF1-4C3C-92FA-555D4F8201C3",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "049FA0ED-A22D-4BD1-B46D-98D643005C2C",
+   "returnedHost": 12062.723304125,
+   "a1Host": 12062.766550666,
+   "latencyMs": 43.24654099946201,
+   "fireHost": 12063.225269875
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r2/Row-09-lens-tele-iso400/Runs/DF377A5B-3CF1-4C3C-92FA-555D4F8201C3/result.json",
+   "runID": "DF377A5B-3CF1-4C3C-92FA-555D4F8201C3",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "F221A4E5-5DEB-4101-9C8F-9A04C96924BD",
+   "returnedHost": 12062.733021791,
+   "a1Host": 12062.777243625,
+   "latencyMs": 44.22183399947244,
+   "fireHost": 12063.222060291
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r3/Row-06-wb-5600/Runs/50C58A2B-61CA-4D62-8B19-ED75CBDF8CF7/result.json",
+   "runID": "50C58A2B-61CA-4D62-8B19-ED75CBDF8CF7",
+   "role": 2,
+   "deviceID": "E5B64BE6-A191-D271-7103-B85B0D32E628",
+   "generation": "0B8BA468-0C70-4579-8685-7FB4D44A1D35",
+   "returnedHost": 12124.550932291,
+   "a1Host": 12124.58001275,
+   "latencyMs": 29.08045900039724,
+   "fireHost": 12125.086487333
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r3/Row-06-wb-5600/Runs/50C58A2B-61CA-4D62-8B19-ED75CBDF8CF7/result.json",
+   "runID": "50C58A2B-61CA-4D62-8B19-ED75CBDF8CF7",
+   "role": 0,
+   "deviceID": "9DA71A5B-CCD4-A172-C5F7-E9A63B1A0932",
+   "generation": "513ACCEB-BD74-4784-B6B1-29E2C0142B26",
+   "returnedHost": 12124.553914041,
+   "a1Host": 12124.582389,
+   "latencyMs": 28.474958999140654,
+   "fireHost": 12125.081077333
+  },
+  {
+   "file": "R22UsabilityGuards-v7/UI-v7/Matrix-r3/Row-06-wb-5600/Runs/50C58A2B-61CA-4D62-8B19-ED75CBDF8CF7/result.json",
+   "runID": "50C58A2B-61CA-4D62-8B19-ED75CBDF8CF7",
+   "role": 1,
+   "deviceID": "ADFB9483-18B0-465E-E9D9-C06B866ECADF",
+   "generation": "4AE327F9-D382-4223-8681-DAC59AED91E2",
+   "returnedHost": 12124.564383791,
+   "a1Host": 12124.592456125,
+   "latencyMs": 28.072334000171395,
+   "fireHost": 12125.083792041
+  }
+ ],
+ "takes": [
+  {
+   "runID": "A8637CC2-28BB-4874-A790-A859BAEB832C",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "989E3F7D-F3EE-4E12-87C3-D305A95E2A56",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "B7981C9A-164E-40DD-A9CE-6A364A218F3A",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "DB621AB6-C574-4896-BCF0-8F3BD255A1DF",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "4CDF5A03-95BF-4229-8CC6-D038D7D2CD48",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "5494CA18-032E-42AB-939E-EE0EC5FEE712",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "E9A612CD-25C6-44E1-AFAA-8BDE3964F78C",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "F07BB249-92A6-47DB-8B24-72F108BB518C",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "C125855B-CE8B-4BE0-8001-8096BD411B76",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "E427E8FE-7FAF-4B2E-B352-F33EE2FAAE37",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "F1692707-B203-47EA-8817-F44C8C82C2F0",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "56AD7828-D626-4A9A-9640-5306614F64E0",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "DDE45BA5-CE4F-4D95-84CA-BEB80DC5B991",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "A275708F-65A9-4020-9D3E-85DC2E004EEF",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "3F5F6052-71F5-4FA4-AF37-D180A4E22D75",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "DC89A4C9-A236-416A-968E-17D0784794DE",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "7B3C849D-A5DD-4214-9973-937257A72602",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "13D3DF58-74C3-4F70-9C7E-9A4557094D5C",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "8A052515-DA94-4E60-9E09-9B35E10DFBA5",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "C3B3E818-513C-4A84-A1FD-81A5606B7E7C",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "0A6BFA28-6ACD-4CB8-8B37-B10F1D75CCA4",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "101EEC06-652A-4BF8-92AB-D97E5E762DF5",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "23BA1633-903A-4482-8EE3-3DBAC001F327",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "4FD102B5-BCE3-495E-BBB8-60ACDB76F252",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "52BA488E-4304-4ADB-96DD-2974F888FC14",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "8F24617F-87BD-4BF1-84CB-7B982F25F0C6",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "B38EC4CB-163B-4DF9-81C9-B1DCE04FEB24",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "B947F753-CA07-4BDC-A712-AB8D1DEB1DF1",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "1EE1EA83-4D4A-4401-95C4-7551EE672993",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "B6825E0D-CF73-498C-8FC0-ECE8708ABF03",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "D01D616E-501C-43C5-8FE5-12740C922B15",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "7BF8EFB1-A2C7-4957-924B-405DAC5ACE17",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "B64FEE20-1A7E-4C6F-B004-3F0A1FE02750",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "909143FB-8810-4415-94F1-D9FB6029ECC3",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "55B02F07-F962-42D8-BCAB-E83CF7B83957",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "5F0FE6E6-B826-4822-9D68-82C625C8869F",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "22383E7B-A370-4D3C-8EE3-4CAD68AD437D",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "91D8016B-7844-4D97-8670-9BAFDAB90FF2",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "880FD3A9-B184-4D50-A58E-02630AAB9A47",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "DAC0FE57-FE29-4618-AD0F-7DD82E03138A",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "0B9FDF8C-A5E6-4C8F-92BC-51D236B368DD",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "20A19B00-E510-4ABA-90FD-6687BB5D9AE4",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "49506320-62ED-4919-80BE-76C1EA8E5926",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "866F941D-78D5-4A08-ADBB-E1563274A54E",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "56631302-C10C-4960-B818-B6811E66282B",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "597FC9B9-0C57-4FA1-9FE6-5317F01FF53C",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "75C49F98-2B12-4E27-9A17-C586E15E6D45",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "1581A050-0008-4457-9763-27D24DD1308D",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "C7160D94-E184-479C-90FC-BFDFBF0D910B",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "6FC03BA1-0C20-4235-9759-79F0DD3D474F",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "35E4B179-7174-41F8-A8C5-1DD41B327E33",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "59E2787E-660A-4B6C-AEED-8FF5F1213F7C",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "9D291528-E243-42EA-9C01-CBC5E8F14841",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "A5C9922A-361F-447C-91F0-240334F927AD",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "BBDA78D2-933E-4DAF-BA77-C8A8A0800E05",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "3F9A40CB-9FEB-498E-A8BF-AB35F8CEB188",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "014C2B76-5C44-4330-97EC-3566C102C629",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "82CCDFFE-44E7-45A5-894A-958CC0C0538D",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "D33D6425-E277-40D9-AE23-CC2477836666",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "6A037458-85AC-4858-B740-914B5661C2FE",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "E2C24DDC-6E55-47FC-B1FD-C0F3598C034A",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "E2E608A3-5585-4C02-985C-8DEF95F5E30B",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "06A8BE9F-4B25-4606-8A12-289B7F239363",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "46D07A02-1714-4800-B111-FBB70CF3C444",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "442232A2-D53C-4859-9983-A0A230A334F7",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "186F9F15-A02E-4616-B8B5-32A041EA666E",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "51B42022-DFF2-451E-9F6C-D6880F6C5AED",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "AF376600-A8F6-4C44-A61E-CEFADF22260B",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "139724E2-C4E7-4281-949E-235DEFD9EF6F",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "BFD1A35D-8371-4517-8CAC-9F24C7FD753E",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "648CF666-14E0-4299-83E2-B83015BADFAC",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "19C352DB-1AF5-499C-9966-0D600F845FE7",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "4BC93267-754E-4951-9E61-D10EA59BB5C7",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "910DA8AA-7952-459A-B980-CFC9B4341B72",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "7B87958C-FAB6-4EDE-B019-3EDBA98E479F",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "CA02BD88-E0CC-4D2A-836F-12DFD3CCFD0B",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "472C8A5B-9E90-4626-9B3A-6423CC0DBF6E",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "B8153153-AF7F-410F-B493-C05A89B6C642",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "6C7E1C14-4DD8-4A13-87CA-39D5F3EC1CDF",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "D66F2A27-E658-4EAC-AEF1-46F39BFA16B5",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "27E189DA-A309-4A80-9967-CCBD94955B7C",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "08546AFA-FDC0-412A-8FBD-AC457AD50F3F",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "3C67D8E5-BDDC-45A3-99F3-B62AC6E1AA13",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "DF377A5B-3CF1-4C3C-92FA-555D4F8201C3",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  },
+  {
+   "runID": "50C58A2B-61CA-4D62-8B19-ED75CBDF8CF7",
+   "rolesFired": [
+    0,
+    1,
+    2
+   ],
+   "ffe1Roles": [
+    0,
+    1,
+    2
+   ],
+   "obsCount": 3
+  }
+ ]
+}

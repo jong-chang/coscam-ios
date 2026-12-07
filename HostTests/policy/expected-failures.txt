@@ -1,0 +1,4 @@
+# evaluate_r22_policy.py のうち、今のソースでは意味を失っている検査（ここに無い失敗は不合格になる）。
+# R22v7 時点の時計判定との一致を見る検査。R24 で時計判定を意図して変えたため役目を終えた。
+# 代わりの検査は clock（R24 の差分テスト）。
+clock regression evaluation.json present

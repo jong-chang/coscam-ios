@@ -1,0 +1,72 @@
+COSCAM
+Copyright 2026 motoki1015jl-source
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes or depends on the third-party components listed below.
+Each remains under its own license; the full license texts are referenced.
+
+------------------------------------------------------------------------------
+1. MediaPipe Tasks for iOS 0.10.21 (MediaPipeTasksCommon, MediaPipeTasksVision)
+------------------------------------------------------------------------------
+Copyright The MediaPipe Authors and Google LLC
+Source:   https://github.com/google-ai-edge/mediapipe
+Binaries: https://dl.google.com/cpdc/20250131-063213/MediaPipeTasksCommon-0.10.21.tar.gz
+          https://dl.google.com/cpdc/20250131-063213/MediaPipeTasksVision-0.10.21.tar.gz
+License:  Apache License 2.0
+Not stored in this repository. The XCFrameworks and graph libraries are
+downloaded into Vendor/ (see README.md) and linked into the app. The LICENSE
+file shipped in those archives also contains additional third-party notices
+(for example, a notice for UTF code by Rob Pike and Ken Thompson, Copyright (c)
+2002 Lucent Technologies); it is reproduced in CosplayCamera/MediaPipe-LICENSE.txt
+and must be retained in redistributions.
+
+------------------------------------------------------------------------------
+2. MediaPipe models: Face Landmarker (float16, v1) and
+   Selfie Multiclass Segmentation 256x256 (float32, v1)
+------------------------------------------------------------------------------
+Copyright The MediaPipe Authors and Google LLC
+Files:    CosplayCamera/face_landmarker.task
+          CosplayCamera/selfie_multiclass_256x256.tflite
+Sources:  https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+          https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/1/selfie_multiclass_256x256.tflite
+License:  Apache License 2.0 (as recorded in CosplayCamera/MediaPipe-LICENSE.txt)
+The files are unmodified and are bundled with the app.
+
+------------------------------------------------------------------------------
+3. Depth Anything V2 Small, Core ML (DepthAnythingV2SmallF16, revision cfef6f6)
+------------------------------------------------------------------------------
+Model authors: Lihe Yang et al. Core ML conversion distributed by Apple.
+Files:    CosplayCamera/DepthAnythingV2SmallF16.mlpackage
+Sources:  https://github.com/DepthAnything/Depth-Anything-V2
+          https://huggingface.co/apple/coreml-depth-anything-v2-small
+License:  Apache License 2.0 (see CosplayCamera/DepthAnything-LICENSE.txt)
+The weights are unmodified and are bundled with the app. Only the Small model
+is included. The Base, Large and Giant Depth Anything V2 models are licensed
+under CC-BY-NC-4.0 (non-commercial) and are NOT included or used.
+
+------------------------------------------------------------------------------
+4. GoogleSignIn-iOS and its Swift Package dependencies
+------------------------------------------------------------------------------
+Resolved through Swift Package Manager (not stored in this repository; versions
+pinned in CosplayCamera.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved).
+All are licensed under the Apache License 2.0.
+
+  GoogleSignIn-iOS 9.2.0        Copyright Google LLC        https://github.com/google/GoogleSignIn-iOS
+  AppAuth-iOS 2.1.0             Copyright Google Inc., The AppAuth Authors
+                                                            https://github.com/openid/AppAuth-iOS
+  GTMAppAuth 5.0.0              Copyright Google LLC        https://github.com/google/GTMAppAuth
+  gtm-session-fetcher 3.5.0     Copyright Google Inc.       https://github.com/google/gtm-session-fetcher
+  GoogleUtilities 8.1.3         Copyright Google LLC        https://github.com/google/GoogleUtilities
+  app-check 11.3.2              Copyright Google LLC        https://github.com/google/app-check
+  interop-ios-for-google-sdks 101.0.0
+                                Copyright Google LLC        https://github.com/google/interop-ios-for-google-sdks
+  promises 2.4.1                Copyright Google Inc.       https://github.com/google/promises
+
+------------------------------------------------------------------------------
+Trademarks
+------------------------------------------------------------------------------
+Godox and A2 are trademarks of their respective owner. COSCAM is an independent
+project and is not affiliated with, endorsed by, or supported by Godox. iPhone,
+iOS, Xcode and Core ML are trademarks of Apple Inc. Google, Google Drive and
+MediaPipe are trademarks of Google LLC.
