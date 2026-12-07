@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest an idea or improvement / 機能の提案
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check the Roadmap and Current limitations in the README first.
+        Proposals that loosen synchronization thresholds, timeouts or guards, re-send failed fire commands,
+        or force-release a busy flash will not be accepted.
+        日本語でも構いません。
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: hardware
+    attributes:
+      label: Does this need real-device testing?
+      description: Anything that touches capture or BLE has to be verified on hardware.
+      options:
+        - "Yes (capture / BLE / flash)"
+        - "No (host-testable or docs only)"
+        - "Not sure"

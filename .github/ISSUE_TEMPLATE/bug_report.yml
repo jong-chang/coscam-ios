@@ -1,0 +1,63 @@
+name: Bug report
+description: Report a problem with COSCAM / 不具合の報告
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please do not paste tokens, OAuth client IDs, signing team IDs or other secrets.
+        日本語でも構いません。トークンや ID などの秘密の値は貼らないでください。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: COSCAM version or commit
+      placeholder: e.g. 0.31.1 or a commit hash
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      description: The `hardwareOS` value in the capture's `configuration.json` is ideal, if available.
+      placeholder: e.g. iPhone19,7, iOS 27.0.1
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Flash sync (Godox A2 / BLE)
+        - Camera / RAW capture
+        - Photo editing
+        - Google Drive sharing
+        - Build / host tests
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: flashes
+    attributes:
+      label: Flash setup (if relevant)
+      placeholder: e.g. three Godox A2 units, firmware version if known
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or output
+      description: Build log, host test output, or relevant capture records. Remove any personal data first.
+      render: text
