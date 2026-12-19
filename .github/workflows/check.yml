@@ -33,7 +33,7 @@ jobs:
           /bin/bash --version | head -1
           sw_vers; xcodebuild -version; xcrun swiftc --version
           rc=0
-          run() { /bin/bash .claude/hooks/on-stop.sh < /dev/null > out.txt 2> err.txt; rc=$?; echo "exit=$rc stdout=[$(cat out.txt)]"; }
+          run() { rc=0; /bin/bash .claude/hooks/on-stop.sh < /dev/null > out.txt 2> err.txt || rc=$?; echo "exit=$rc stdout=[$(cat out.txt)]"; }
           expect() { if [ "$rc" != "$1" ]; then echo "expected exit $1, got $rc"; cat err.txt; cat .build/check-hook/check.log; exit 1; fi; }
           echo "--- 1. clean tree passes"; run; expect 0; cat .build/check-hook/check.log
           echo "--- 2. unchanged tree is not re-checked"; m1=$(stat -f %m .build/check-hook/check.log); sleep 2; run; expect 0
