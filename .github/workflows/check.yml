@@ -19,3 +19,37 @@ jobs:
         run: bash Scripts/check.sh
         env:
           CHECK_REQUIRE_HOSTTESTS: "1"
+
+  # 一時的なジョブ: Stop hook を macOS の標準の bash で実際に動かして確かめる。確認できたら消す。
+  hook-selftest:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Stop hook self-test
+        run: |
+          set -u
+          export CLAUDE_PROJECT_DIR="$PWD"
+          /bin/bash --version | head -1
+          sw_vers; xcodebuild -version; xcrun swiftc --version
+          rc=0
+          run() { /bin/bash .claude/hooks/on-stop.sh < /dev/null > out.txt 2> err.txt; rc=$?; echo "exit=$rc stdout=[$(cat out.txt)]"; }
+          expect() { if [ "$rc" != "$1" ]; then echo "expected exit $1, got $rc"; cat err.txt; cat .build/check-hook/check.log; exit 1; fi; }
+          echo "--- 1. clean tree passes"; run; expect 0; cat .build/check-hook/check.log
+          echo "--- 2. unchanged tree is not re-checked"; m1=$(stat -f %m .build/check-hook/check.log); sleep 2; run; expect 0
+          m2=$(stat -f %m .build/check-hook/check.log); [ "$m1" = "$m2" ] || { echo "check was re-run"; exit 1; }
+          echo "--- 3. broken wiring is sent back three times, then released"
+          python3 -I -c "
+          import json, pathlib
+          row = json.load(open('HostTests/unit_timing/wiring.json'))[0]
+          p = pathlib.Path('CosplayCamera') / row['file']
+          p.write_text(''.join(l for l in p.read_text().splitlines(keepends=True) if row['needle'] not in l))
+          "
+          for i in 1 2 3; do run; expect 2; done
+          tail -n 25 err.txt
+          run; expect 0; grep -q systemMessage out.txt
+          echo "--- 4. reverted tree passes again"; git checkout HEAD -- CosplayCamera; run; expect 0
+          echo "--- 5. only the three newest hook runs are kept"
+          ls -1 .build/hosttests; cat .build/check-hook/runs
+          [ "$(ls -1 .build/hosttests | wc -l)" -eq 3 ] || { echo "prune failed"; exit 1; }
+          echo "hook self-test passed"
