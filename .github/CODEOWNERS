@@ -1,0 +1,9 @@
+# 合否の基準を決めるファイル。変えるときはメンテナーが見る。
+# （ブランチ保護で「コードオーナーのレビュー必須」にしたときにだけ、マージを止める効力を持つ）
+/.github/                                  @jong-chang
+/.claude/                                  @jong-chang
+/REVIEW.md                                 @jong-chang
+/Scripts/check.sh                          @jong-chang
+/HostTests/run_all.sh                      @jong-chang
+/HostTests/tools/                          @jong-chang
+/HostTests/policy/expected-failures.txt    @jong-chang

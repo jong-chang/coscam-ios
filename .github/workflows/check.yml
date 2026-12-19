@@ -1,0 +1,21 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  # ブランチ保護で必須にするジョブ名は「check」。条件で囲まない（飛ばされたジョブは成功扱いになるため）。
+  check:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Scripts/check.sh
+        run: bash Scripts/check.sh
+        env:
+          CHECK_REQUIRE_HOSTTESTS: "1"
